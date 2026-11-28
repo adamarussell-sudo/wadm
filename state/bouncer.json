@@ -335,6 +335,14 @@
   "title": "CBS Radio Mystery Theater_75-03-24_(0244)_The Deadly Double",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977123": {
+  "at": "2026-11-28T21:52:19.595819+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_75-04-25_(0263)_Till Death Do Us Join",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977176": {
   "at": "2026-11-12T21:51:50.609776+00:00",
   "by": "keywords",
@@ -967,6 +975,14 @@
   "title": "Episode #047 ... Rousseau pt. 3 - The General Will",
   "verdict": "air"
  },
+ "philosophize-this|44d90f66c63b5c3fa81481df68096e85": {
+  "at": "2026-11-28T21:52:19.595819+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #116 ... Structuralism and Mythology pt. 1",
+  "verdict": "air"
+ },
  "philosophize-this|56ad5a30-d33a-11ee-bd24-cb605acf7284": {
   "at": "2026-11-12T11:08:01.134415+00:00",
   "by": "keywords",
@@ -1447,6 +1463,14 @@
   "title": "Bonus: Meg Wolitzer Talks to Alison Stewart",
   "verdict": "air"
  },
+ "shop-talk-live-fine-woodworking|0044b96e-b1d1-4fca-9414-492cc4d56de2": {
+  "at": "2026-11-28T21:52:19.595819+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Shop Talk Live - Fine Woodworking",
+  "title": "STL380: How to Write a Woodworking Book, with Chris Schwarz",
+  "verdict": "air"
+ },
  "shop-talk-live-fine-woodworking|7faa715c-6a37-4afa-9dce-963f46959f84": {
   "at": "2026-11-01T21:40:38.438238+00:00",
   "by": "keywords",
@@ -1759,6 +1783,14 @@
   "title": "#2692: Onstar, Lousy Radio Show, Please",
   "verdict": "air"
  },
+ "the-best-of-car-talk|6bfebc4d-8578-43af-8656-3b0685605162": {
+  "at": "2026-11-28T21:52:19.595819+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Car Talk",
+  "title": "#2695: Butt Cold",
+  "verdict": "air"
+ },
  "the-best-of-car-talk|7eadff8e-02d0-4ad4-b141-18390bed4adb": {
   "at": "2026-11-13T21:51:57.590521+00:00",
   "by": "keywords",
@@ -1861,6 +1893,14 @@
   "reason": "clean",
   "show": "The Best of Coast to Coast AM",
   "title": "The Strange - Best of Coast to Coast AM - 11/20/26",
+  "verdict": "air"
+ },
+ "the-best-of-coast-to-coast-am|d15e84e9-bbb2-4f62-8ecb-b51000ae35e1": {
+  "at": "2026-11-28T21:52:19.595819+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Akashic Records - Best of Coast to Coast AM - 11/27/26",
   "verdict": "air"
  },
  "the-best-of-coast-to-coast-am|d169b35e-994c-433a-8294-b4fa00fd5123": {
