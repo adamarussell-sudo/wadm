@@ -319,6 +319,14 @@
   "title": "CBS Radio Mystery Theater_75-01-24_(0211)_The Flowers Of Death",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977090": {
+  "at": "2026-11-30T22:04:08.220347+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_75-03-13_(0238)_Death Pays No Dividend",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977091": {
   "at": "2026-11-16T21:53:47.486465+00:00",
   "by": "keywords",
@@ -591,6 +599,14 @@
   "title": "693. What’s Our Job as Humans Anymore?",
   "verdict": "air"
  },
+ "freakonomics-radio|8e701669-dbba-4181-bbf7-241b08b26faf": {
+  "at": "2026-11-30T22:04:08.220347+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "697. Whose Game Are You Playing?",
+  "verdict": "air"
+ },
  "freakonomics-radio|c7a5d16d-c9c2-4986-bf39-5edd0bcf6054": {
   "at": "2026-11-07T21:41:37.696310+00:00",
   "by": "keywords",
@@ -693,6 +709,14 @@
   "reason": "clean",
   "show": "Hit Parade",
   "title": "Chestnut Roasters, Part 2",
+  "verdict": "air"
+ },
+ "hit-parade|48598d96-53de-11ed-bd54-dbba09bdb314": {
+  "at": "2026-11-30T22:04:08.220347+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Hit Parade",
+  "title": "Rolling in God’s Royal Uptown Road Edition.",
   "verdict": "air"
  },
  "i-dream-of-cameras|5fc70edcd32fb7060d0fb7a0:5fc7e3002b4aac18447aa59a:6486436fbb1e494909e2d03c": {
@@ -1959,6 +1983,14 @@
   "title": "Divine Intervention - Best of Coast to Coast AM - 11/2/26",
   "verdict": "air"
  },
+ "the-best-of-coast-to-coast-am|71259625-e231-4dd9-ae83-b51200fd2b55": {
+  "at": "2026-11-30T22:04:08.220347+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Episode 319: Voices from the Dead: The Mediumship of Estelle Roberts",
+  "verdict": "air"
+ },
  "the-best-of-coast-to-coast-am|789f389d-e027-47c7-9426-b50c00b2fd47": {
   "at": "2026-11-24T22:02:37.998755+00:00",
   "by": "keywords",
@@ -2397,6 +2429,14 @@
   "reason": "clean",
   "show": "TRIGGERnometry",
   "title": "“I’m a Woman - Let Me Play in the WNBA!” - Basketball Star Enes Kanter",
+  "verdict": "air"
+ },
+ "triggernometry|88c889ee-ea6c-11f1-b02e-07cf42a1329d": {
+  "at": "2026-11-30T22:04:08.220347+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "TRIGGERnometry",
+  "title": "AI Will Take Your Job and Make Billionaires Richer - Andrew Yang",
   "verdict": "air"
  },
  "triggernometry|91c88b02-d491-11f1-935f-7b0ef5bc20f1": {
