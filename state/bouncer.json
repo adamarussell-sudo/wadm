@@ -927,6 +927,14 @@
   "title": "Ep 766 - Picnic at Hanging Rock, by Joan Lindsay",
   "verdict": "air"
  },
+ "overdue|gid://art19-episode-locator/V0/IYeiOIC4bCD0WW8r__u4tdgmcVSW9Cl09yFH_WkSzAg": {
+  "at": "2026-11-30T11:17:59.872601+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Overdue",
+  "title": "Ep 778 - The Far Side, by Gary Larson",
+  "verdict": "air"
+ },
  "overdue|gid://art19-episode-locator/V0/QzcTXk132lUtjHJeha3CgUlx1vbjmyT8xUGazr0WWj8": {
   "at": "2026-11-14T21:41:49.110119+00:00",
   "by": "keywords",
@@ -1183,6 +1191,14 @@
   "title": "Is the BEST Camera EVER coming soon?",
   "verdict": "air"
  },
+ "picture-this-photography-podcast|b1bd2519-9ea2-4a83-a67c-8b8bc60fa174": {
+  "at": "2026-11-30T11:17:59.872601+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Picture This: Photography Podcast",
+  "title": "DSLRs are Dead",
+  "verdict": "air"
+ },
  "picture-this-photography-podcast|c466c875-6290-487f-bba4-483ee1577cb1": {
   "at": "2026-11-02T11:02:52.878475+00:00",
   "by": "keywords",
@@ -1357,6 +1373,14 @@
   "reason": "clean",
   "show": "Scamtown",
   "title": "What the Puck? | 11",
+  "verdict": "air"
+ },
+ "scamtown|gid://art19-episode-locator/V0/iXpoDgttIdA772twuYRtuSo4GoS97PC9XBihul2XVL4": {
+  "at": "2026-11-30T11:17:59.872601+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Scamtown",
+  "title": "Threatin | 8",
   "verdict": "air"
  },
  "selected-shorts|1852c5e6-6421-4866-a46a-aed8011055fc": {
@@ -1621,6 +1645,14 @@
   "reason": "clean",
   "show": "SmartLess",
   "title": "\"Gwyneth Paltrow\"",
+  "verdict": "air"
+ },
+ "smartless|3eb3b983-fd9b-497b-b73f-70a66a12a3c5": {
+  "at": "2026-11-30T11:17:59.872601+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "\"Peter Farrelly\"",
   "verdict": "air"
  },
  "smartless|5d6bb731-1810-4e8a-ba59-5b52b15a8fbb": {
