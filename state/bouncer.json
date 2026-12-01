@@ -103,6 +103,14 @@
   "title": "“Mr. Brightside”—The Killers",
   "verdict": "air"
  },
+ "60-songs-that-explain-the-90s|e7b5ccea-d6d6-11ec-a4e9-675ad5a0f1a5": {
+  "at": "2026-12-01T22:47:43.865870+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "60 Songs That Explain the '90s",
+  "title": "Shania Twain—“Man! I Feel Like a Woman!”",
+  "verdict": "air"
+ },
  "60-songs-that-explain-the-90s|e8a131cc-e9df-11ed-9e9e-b3d06a698197": {
   "at": "2026-11-12T21:51:50.609776+00:00",
   "by": "keywords",
@@ -229,6 +237,14 @@
   "reason": "clean",
   "show": "CBS Radio Mystery Theater | Old Time Radio",
   "title": "Ep0405 | \"Sagamore Cottage\"",
+  "verdict": "air"
+ },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634952.mp3": {
+  "at": "2026-12-01T22:47:43.865870+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep0440 | \"The Death Trail\"",
   "verdict": "air"
  },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634993.mp3": {
@@ -517,6 +533,14 @@
   "reason": "clean",
   "show": "Conan O'Brien Needs A Friend",
   "title": "For the Love of Butts",
+  "verdict": "air"
+ },
+ "crime-junkie|015d27fc-7ec8-4809-b2a9-50c06e266f2a": {
+  "at": "2026-12-01T22:47:43.865870+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Crime Junkie",
+  "title": "MURDERED: Erica Pedroza",
   "verdict": "air"
  },
  "crime-junkie|5f120cf3-767a-493e-82e9-24dfbc85730c": {
@@ -1495,6 +1519,14 @@
   "title": "Bonus: Meg Wolitzer and Mona Eltahawy Talk Being a Dangerous Woman",
   "verdict": "air"
  },
+ "selected-shorts|747b71f9-11a9-4df9-8742-292063277da5": {
+  "at": "2026-12-01T22:47:43.865870+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "A Conversation with Andy Borowitz",
+  "verdict": "air"
+ },
  "selected-shorts|856d6f81-f39c-472d-affd-05f862fe7d9c": {
   "at": "2026-11-20T21:53:53.365150+00:00",
   "by": "keywords",
@@ -1629,6 +1661,14 @@
   "reason": "clean",
   "show": "Shop Talk Live - Fine Woodworking",
   "title": "STL 165: Staying Safe in the Shop",
+  "verdict": "air"
+ },
+ "shop-talk-live-fine-woodworking|b981c12244bcd514ee238a1e4aa2ceea": {
+  "at": "2026-12-01T22:47:43.865870+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Shop Talk Live - Fine Woodworking",
+  "title": "STL 111: Get to know Garrett Hack better",
   "verdict": "air"
  },
  "shopnotes-podcast|0e5d9c90-dee5-11f1-a5df-1bde65497de9": {
