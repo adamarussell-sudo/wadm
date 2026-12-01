@@ -127,7 +127,7 @@
  },
  "overdue": {
   "art": null,
-  "checked": "2026-11-30T11:17:59.872601+00:00",
+  "checked": "2026-12-01T12:20:00.962746+00:00",
   "feed": "https://rss.art19.com/overdue",
   "name": "Overdue"
  },
@@ -162,6 +162,14 @@
   "checked": "2026-11-06T21:44:52.389383+00:00",
   "feed": "https://feed.podbean.com/oriontaraban/feed.xml",
   "name": "PsycHacks"
+ },
+ "reasonable-doubt": {
+  "apple_id": 1022539239,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f3/68/ca/f368cad8-7da6-a52c-2a16-b6e1dd91f7d4/mza_13099687473585735250.jpeg/600x600bb.jpg",
+  "artist": "PodcastOne",
+  "checked": "2026-12-01T12:20:00.962746+00:00",
+  "feed": "https://rss.art19.com/reasonable-doubt",
+  "name": "Reasonable Doubt"
  },
  "sawbones-a-marital-tour-of-misguided-medicine": {
   "apple_id": 665149280,
@@ -245,7 +253,7 @@
  },
  "the-best-of-car-talk": {
   "art": null,
-  "checked": "2026-11-30T11:17:59.872601+00:00",
+  "checked": "2026-12-01T12:20:00.962746+00:00",
   "feed": "https://feeds.npr.org/510208/podcast.xml",
   "name": "The Best of Car Talk"
  },

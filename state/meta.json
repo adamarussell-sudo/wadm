@@ -1,6 +1,11 @@
 {
- "added": [],
- "discovery_month": "2026-11",
- "episode_no": 300,
+ "added": [
+  {
+   "name": "A History of Rock Music in 500 Songs",
+   "tier": "wildcard"
+  }
+ ],
+ "discovery_month": "2026-12",
+ "episode_no": 305,
  "since_wildcard": 0
 }
