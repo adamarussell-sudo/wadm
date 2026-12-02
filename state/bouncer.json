@@ -1119,6 +1119,14 @@
   "title": "Episode #042 ... Optimism",
   "verdict": "air"
  },
+ "philosophize-this|73b7684662b24a981ee5d182dc36992b": {
+  "at": "2026-12-02T12:16:07.547609+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #094 ... A Look at Suffering",
+  "verdict": "air"
+ },
  "philosophize-this|838eb5203873d964abf1b294620256ca": {
   "at": "2026-11-08T10:47:57.518019+00:00",
   "by": "keywords",
@@ -1871,6 +1879,14 @@
   "title": "\"Born to Run\" by Bruce Springsteen",
   "verdict": "air"
  },
+ "strong-songs|73951c4c-a7fa-4d9b-8943-fea18c494023": {
+  "at": "2026-12-02T12:16:07.547609+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Strong Songs",
+  "title": "Some Bonus Beatles Covers",
+  "verdict": "air"
+ },
  "strong-songs|87c20666e4a2490396a86907e5d74be0": {
   "at": "2026-11-27T10:59:06.568255+00:00",
   "by": "keywords",
@@ -2295,6 +2311,22 @@
   "title": "Ex-CIA Officer: Trump Knew About The China Spy And Didn't Care! | John Kiriakou & Aliia Roza",
   "verdict": "bounce"
  },
+ "the-diary-of-a-ceo-with-steven-bartlett|flightcast:01M83ZS5JCXBDPHD85G438F2NR": {
+  "at": "2026-12-02T12:16:07.547609+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Diary Of A CEO with Steven Bartlett",
+  "title": "Most Replayed Moment: The Parts of Success You Don't See - Tom Aspinall",
+  "verdict": "air"
+ },
+ "the-diary-of-a-ceo-with-steven-bartlett|flightcast:01M8ATTNEJNH9PEBAS9ZJASH81": {
+  "at": "2026-12-02T12:16:07.547609+00:00",
+  "by": "keywords",
+  "reason": "mentions trump",
+  "show": "The Diary Of A CEO with Steven Bartlett",
+  "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
+  "verdict": "bounce"
+ },
  "the-journal|72853ebc-d89b-11f1-b8d4-ef1a71586f64": {
   "at": "2026-11-05T21:51:43.918012+00:00",
   "by": "keywords",
@@ -2405,6 +2437,14 @@
   "reason": "clean",
   "show": "The Mortise & Tenon Podcast",
   "title": "57 – “The Natural Order Reflected in the Work of Man” Pye Ch 6",
+  "verdict": "air"
+ },
+ "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/1506566812": {
+  "at": "2026-12-02T12:16:07.547609+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Mortise & Tenon Podcast",
+  "title": "63 – A Critique of David Pye",
   "verdict": "air"
  },
  "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/2022217393": {
