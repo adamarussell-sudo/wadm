@@ -399,6 +399,14 @@
   "title": "CBS Radio Mystery Theater_78-01-27_(0772)_The Defectors",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978464": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_78-08-11_(0878)_Doctor Eduardo",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978515": {
   "at": "2026-11-06T21:44:52.389383+00:00",
   "by": "keywords",
@@ -517,6 +525,14 @@
   "reason": "clean",
   "show": "Conan O'Brien Needs A Friend",
   "title": "Olivia Colman",
+  "verdict": "air"
+ },
+ "conan-o-brien-needs-a-friend|996659ef-b2ad-403f-80a9-db6bcaa7a9b6": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Conan O'Brien Needs A Friend",
+  "title": "Breaking Down the James Bond News with the Chill Chums",
   "verdict": "air"
  },
  "conan-o-brien-needs-a-friend|af313069-c600-42ff-abb6-da697f412f65": {
@@ -693,6 +709,14 @@
   "reason": "clean",
   "show": "Hit Parade",
   "title": "With or Without U2 Edition Part 1",
+  "verdict": "air"
+ },
+ "hit-parade|1000699131764": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Hit Parade",
+  "title": "Singing Nuns and Green Tambourines Edition Part 2",
   "verdict": "air"
  },
  "hit-parade|1000798943776": {
@@ -1135,6 +1159,14 @@
   "title": "Episode #024 ... Montaigne",
   "verdict": "air"
  },
+ "philosophize-this|9eaf32f8-ee90-11f1-a294-17ede445f8a1": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #254 ... The Philosophy of Alan Watts - What is reality?",
+  "verdict": "air"
+ },
  "philosophize-this|9fe35e3373864838aa40b4a29caed2e7": {
   "at": "2026-11-27T22:00:27.852832+00:00",
   "by": "keywords",
@@ -1197,6 +1229,14 @@
   "reason": "clean",
   "show": "Picture This: Photography Podcast",
   "title": "BEWARE: Photography SCAMS",
+  "verdict": "air"
+ },
+ "picture-this-photography-podcast|8874ee0b-8751-4cb6-aaa5-51c6b251bad9": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Picture This: Photography Podcast",
+  "title": "Canon R7 & R10 LEAKED! Sorry, Fuji :(",
   "verdict": "air"
  },
  "picture-this-photography-podcast|89950c63-f7ca-42d6-ad5a-56165e1ed325": {
@@ -1373,6 +1413,14 @@
   "reason": "clean",
   "show": "Planet Money",
   "title": "Indicators of the Year, Past and Future",
+  "verdict": "air"
+ },
+ "planet-money|e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "Remembering Warren Buffett’s big bet",
   "verdict": "air"
  },
  "psychacks|oriontaraban.podbean.com/29b08edb-1edf-3634-abd8-5a16ad780048": {
@@ -1599,6 +1647,14 @@
   "title": "Pushed from the Nest",
   "verdict": "air"
  },
+ "selected-shorts|be7d993a-6508-424d-8e6f-1603c06b4419": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "History's Clown Car",
+  "verdict": "air"
+ },
  "selected-shorts|ca62bdac-0571-403e-818c-a4163c8c0a41": {
   "at": "2026-11-16T21:53:47.486465+00:00",
   "by": "keywords",
@@ -1695,6 +1751,14 @@
   "title": "ShopNotes Podcast E159: So Much Material There",
   "verdict": "air"
  },
+ "shopnotes-podcast|8764cff6-60bf-11ef-a409-2f09a79b504c": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "ShopNotes Podcast",
+  "title": "ShopNotes Podcast E205: Wine-Infused Ideas",
+  "verdict": "air"
+ },
  "shopnotes-podcast|9bb426b4-e36c-11f1-8435-23fd99350b33": {
   "at": "2026-11-25T22:01:10.770874+00:00",
   "by": "keywords",
@@ -1789,6 +1853,14 @@
   "reason": "clean",
   "show": "SmartLess",
   "title": "\"RE-RELEASE: Reese Witherspoon\"",
+  "verdict": "air"
+ },
+ "smartless|99f01603-723d-4857-8fa6-c5ffca5ccee1": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "\"Pedro Pascal – LIVE at The Hollywood Bowl\"",
   "verdict": "air"
  },
  "smartless|a081e902-1bfb-4729-b790-65cc4f2a1ad8": {
@@ -2101,6 +2173,14 @@
   "reason": "clean",
   "show": "The Best of Coast to Coast AM",
   "title": "Egyptian Pyramids - Best of Coast to Coast AM - 11/3/26",
+  "verdict": "air"
+ },
+ "the-best-of-coast-to-coast-am|a6aa8bcd-b0aa-444b-b05a-b51500ac4df9": {
+  "at": "2026-12-03T20:59:59.101370+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Graveyards - Best of Coast to Coast AM - 12/2/26",
   "verdict": "air"
  },
  "the-best-of-coast-to-coast-am|b2864cee-9dd2-4c9c-82c0-b50a00b47430": {
