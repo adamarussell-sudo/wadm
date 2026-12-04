@@ -439,6 +439,14 @@
   "title": "CR032/PH18 - Glenn",
   "verdict": "air"
  },
+ "cocaine-rhinestones-the-history-of-country-music|cb5e372a-eef0-475d-bc66-7a7eec4486e5": {
+  "at": "2026-12-04T07:08:07.154784+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Cocaine & Rhinestones: The History of Country Music",
+  "title": "CR023/PH09 - Loneliness Surrounds: Virginia Wynette Pugh",
+  "verdict": "air"
+ },
  "cocaine-rhinestones-the-history-of-country-music|http://cocaineandrhinestones.com/?p=23": {
   "at": "2026-11-22T10:51:54.949688+00:00",
   "by": "keywords",
@@ -613,6 +621,14 @@
   "reason": "clean",
   "show": "Everyday Woodworking",
   "title": "Do You Need A CNC?",
+  "verdict": "air"
+ },
+ "freakonomics-radio|17f79d45-e41c-478e-b687-b671a058dd7d": {
+  "at": "2026-12-04T07:08:07.154784+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "Why Is It So Hard (and Expensive) to Build Anything in America? (Update)",
   "verdict": "air"
  },
  "freakonomics-radio|78a00ad3-9e1d-40d0-9d81-c3cdfb9a8b30": {
@@ -1101,6 +1117,14 @@
   "reason": "clean",
   "show": "Philosophize This!",
   "title": "Episode #047 ... Rousseau pt. 3 - The General Will",
+  "verdict": "air"
+ },
+ "philosophize-this|43050644-eb36-47a3-878a-fac7e709d65b": {
+  "at": "2026-12-04T07:08:07.154784+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #176 ... Susan Sontag - Do you criticize yourself the way you criticize a movie?",
   "verdict": "air"
  },
  "philosophize-this|44d90f66c63b5c3fa81481df68096e85": {
@@ -1879,6 +1903,14 @@
   "title": "\"Ray Winstone\"",
   "verdict": "air"
  },
+ "smartless|d61629b1-61d8-4919-83c8-ca5d13281bf4": {
+  "at": "2026-12-04T07:08:07.154784+00:00",
+  "by": "keywords",
+  "reason": "mentions biden, kamala harris",
+  "show": "SmartLess",
+  "title": "\"Kamala Harris\"",
+  "verdict": "bounce"
+ },
  "smartless|e2f105ef-0055-4055-b4bb-92a04ad975f5": {
   "at": "2026-11-23T11:11:59.452300+00:00",
   "by": "keywords",
@@ -1925,6 +1957,14 @@
   "reason": "clean",
   "show": "SmartLess",
   "title": "\"Will Forte\"",
+  "verdict": "air"
+ },
+ "smartless|gid://art19-episode-locator/V0/mwq1sLvf_xQBkonNEb1pktBNt2WgIJN23vZo7TN5Cpo": {
+  "at": "2026-12-04T07:08:07.154784+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "\"Amy Schumer\"",
   "verdict": "air"
  },
  "smartless|gid://art19-episode-locator/V0/yrk5o-LopqKStu3NtFParQQgYBfER85IFcANZ6inxT4": {
@@ -2461,6 +2501,14 @@
   "reason": "clean",
   "show": "The Magnus Archives",
   "title": "RQ Network Feed Drop – The 100 Handed – Episode One Small Rock",
+  "verdict": "air"
+ },
+ "the-magnus-archives|6b0981f07055afc83846452d": {
+  "at": "2026-12-04T07:08:07.154784+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Magnus Archives",
+  "title": "The Magnus Protocol – Season 2 Epilogue",
   "verdict": "air"
  },
  "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/1025050783": {
