@@ -7,6 +7,14 @@
   "title": "Fountains of Wayne — “Stacy’s Mom”",
   "verdict": "air"
  },
+ "60-songs-that-explain-the-90s|107f9bb0-edf2-11f1-a087-070d12874fb4": {
+  "at": "2026-12-04T19:00:13.681383+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "60 Songs That Explain the '90s",
+  "title": "The Lonely Island — “Dick In A Box”",
+  "verdict": "air"
+ },
  "60-songs-that-explain-the-90s|1d201cb0-9412-11ee-ad96-2b15875ebf7c": {
   "at": "2026-11-15T10:49:28.079082+00:00",
   "by": "keywords",
@@ -165,6 +173,14 @@
   "reason": "clean",
   "show": "Anatomy of Murder",
   "title": "Lay Your Head to Rest (Timothy Bell)",
+  "verdict": "air"
+ },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634073.mp3": {
+  "at": "2026-12-04T19:00:13.681383+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep1309 | \"I Am The Killer\"",
   "verdict": "air"
  },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634123.mp3": {
@@ -1351,6 +1367,14 @@
   "title": "Why are all cameras Japanese?",
   "verdict": "air"
  },
+ "picture-this-photography-podcast|ff0076cb-c716-4de2-bac7-34ef2fff854e": {
+  "at": "2026-12-04T19:00:13.681383+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Picture This: Photography Podcast",
+  "title": "The Canon R5 reveals the FUTURE: Our 2020 camera predictions",
+  "verdict": "air"
+ },
  "planet-money|1d0454cc-1590-4928-8613-39678c23a5d5": {
   "at": "2026-11-16T11:28:20.678623+00:00",
   "by": "keywords",
@@ -1429,6 +1453,14 @@
   "reason": "clean",
   "show": "Planet Money",
   "title": "The history of light (classic)",
+  "verdict": "air"
+ },
+ "planet-money|da96fc88-0920-4aca-938c-7287124381fa": {
+  "at": "2026-12-04T19:00:13.681383+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "Dark times for Cuba’s economic experiment",
   "verdict": "air"
  },
  "planet-money|e177b62c-a7d9-4d42-87f1-2aa7b2a69c04": {
@@ -1701,6 +1733,14 @@
   "reason": "clean",
   "show": "Selected Shorts",
   "title": "Meg Wolitzer Talks with Denis O'Hare",
+  "verdict": "air"
+ },
+ "selected-shorts|e43f98f4-a8c3-4e29-a533-e8533d3fb90e": {
+  "at": "2026-12-04T19:00:13.681383+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Bonus: Meg Wolitzer Talks to Denis O’Hare",
   "verdict": "air"
  },
  "selected-shorts|e87e17f6-5cd6-4152-902e-8ff1ebffb0b7": {
