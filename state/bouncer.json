@@ -399,6 +399,14 @@
   "title": "CBS Radio Mystery Theater_75-06-23_(0296)_The Mills Of The Gods",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977979": {
+  "at": "2026-12-06T02:17:46.853104+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_77-06-02_(0658)_A God Named Smith (1)",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977993": {
   "at": "2026-11-08T21:41:04.132322+00:00",
   "by": "keywords",
@@ -933,6 +941,14 @@
   "reason": "clean",
   "show": "Myths and Legends",
   "title": "448: Japanese mythology: The Rager",
+  "verdict": "air"
+ },
+ "myths-and-legends|audioboom-01a233b3-3e5b-7d42-8f77-4b27258e8903": {
+  "at": "2026-12-06T02:17:46.853104+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Myths and Legends",
+  "title": "449: Aesop: Four Seasons",
   "verdict": "air"
  },
  "myths-and-legends|e88c553c3b33a9218066644f0c004a41": {
@@ -1501,6 +1517,14 @@
   "reason": "clean",
   "show": "Planet Money",
   "title": "Remembering Warren Buffett’s big bet",
+  "verdict": "air"
+ },
+ "psychacks|oriontaraban.podbean.com/010ab409-d97a-30d8-987b-8e41651c82f3": {
+  "at": "2026-12-06T02:17:46.853104+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "PsycHacks",
+  "title": "Episode 680: How to choose a career (finding your path)",
   "verdict": "air"
  },
  "psychacks|oriontaraban.podbean.com/29b08edb-1edf-3634-abd8-5a16ad780048": {
@@ -2327,6 +2351,14 @@
   "title": "Episode 316: How to PREVENT or CREATE Paranormal Activity!",
   "verdict": "air"
  },
+ "the-best-of-coast-to-coast-am|eaca8f04-ad07-489c-8f3b-b51700ad68e3": {
+  "at": "2026-12-06T02:17:46.853104+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Open Lines - Best of Coast to Coast AM - 12/4/26",
+  "verdict": "air"
+ },
  "the-best-of-coast-to-coast-am|ed44200b-db49-43dd-9392-b50301065e69": {
   "at": "2026-11-15T21:43:41.416504+00:00",
   "by": "keywords",
@@ -2518,6 +2550,14 @@
   "show": "The Diary Of A CEO with Steven Bartlett",
   "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
   "verdict": "bounce"
+ },
+ "the-diary-of-a-ceo-with-steven-bartlett|flightcast:01M8YG2PP1DQSWETJ5HTGBDAZA": {
+  "at": "2026-12-06T02:17:46.853104+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Diary Of A CEO with Steven Bartlett",
+  "title": "Most Replayed Moment: Emma Grede - My Hidden Advantage As A Self-Made Founder",
+  "verdict": "air"
  },
  "the-journal|72853ebc-d89b-11f1-b8d4-ef1a71586f64": {
   "at": "2026-11-05T21:51:43.918012+00:00",
