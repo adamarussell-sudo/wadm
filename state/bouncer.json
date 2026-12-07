@@ -159,6 +159,14 @@
   "title": "100 Objects #25: Beaded Moccasin",
   "verdict": "air"
  },
+ "99-invisible|745141e5-3ac3-4b1d-84b3-33a05fe67cca": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "99% Invisible",
+  "title": "100 Objects #27: Desert Storm Trading Cards",
+  "verdict": "air"
+ },
  "99-invisible|816164d8-b92d-49ed-924e-95dc25b71046": {
   "at": "2026-11-07T10:46:25.276128+00:00",
   "by": "keywords",
@@ -333,6 +341,14 @@
   "reason": "clean",
   "show": "CBS Radio Mystery Theater | Old Time Radio",
   "title": "Ep0010 | \"The Resident\"",
+  "verdict": "air"
+ },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/33730816": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "0003 - The Bullet (1 8 1974)",
   "verdict": "air"
  },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39952319": {
@@ -991,6 +1007,14 @@
   "title": "87-Werewolves: The Lost",
   "verdict": "air"
  },
+ "myths-and-legends|tag:audioboom.com,2024-08-28:/posts/8562367": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Myths and Legends",
+  "title": "382: Sun Wukong: A Good Death (part 1 of 2)",
+  "verdict": "air"
+ },
  "order-of-man|0824c3a3-23bf-4971-91ba-50ce2b00d56a": {
   "at": "2026-11-28T10:55:32.412352+00:00",
   "by": "keywords",
@@ -1439,6 +1463,14 @@
   "title": "Why are all cameras Japanese?",
   "verdict": "air"
  },
+ "picture-this-photography-podcast|d6d18703-3d00-47de-9e2d-b230ad9f9e44": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Picture This: Photography Podcast",
+  "title": "2022 CAMERA PREDICTIONS: Sony a5?",
+  "verdict": "air"
+ },
  "picture-this-photography-podcast|ff0076cb-c716-4de2-bac7-34ef2fff854e": {
   "at": "2026-12-04T19:00:13.681383+00:00",
   "by": "keywords",
@@ -1597,6 +1629,14 @@
   "reason": "clean",
   "show": "PsycHacks",
   "title": "Episode 675: Weight (why it's important to men)",
+  "verdict": "air"
+ },
+ "psychacks|oriontaraban.podbean.com/b4b485c7-7f86-336e-bbd6-db76d694a8ad": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "PsycHacks",
+  "title": "Episode 681: It doesn't matter what she wants (the brutal truth)",
   "verdict": "air"
  },
  "psychacks|oriontaraban.podbean.com/c8a18e7a-b64a-306d-8440-3e3a2feb33c7": {
@@ -1983,6 +2023,14 @@
   "title": "Bloody Triple Murder Madness - El Rancho, New Mexico",
   "verdict": "air"
  },
+ "smartless|19fe864b-0a92-474c-b951-5b8acee1ee23": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "\"Quentin Tarantino\"",
+  "verdict": "air"
+ },
  "smartless|1eb241ee-f261-4b9f-bf3b-8c559a2b0f1a": {
   "at": "2026-11-25T11:02:35.242492+00:00",
   "by": "keywords",
@@ -2215,6 +2263,14 @@
   "title": "#2114 - The Marlon Humphrey Situation Is CRAZY! | Part 2",
   "verdict": "air"
  },
+ "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/NJ_6flanSQ6rmuqKM92FciswKik2I-Zdiocz3yL83Uk": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Adam and Dr. Drew Show",
+  "title": "#2115 - Adam Doubles Down on a Controversial Take | Part 2",
+  "verdict": "air"
+ },
  "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/P5ok9innOVB6a8Iym2ogYVUekWduxDLD6JKUKVh4_1E": {
   "at": "2026-11-20T21:53:53.365150+00:00",
   "by": "keywords",
@@ -2303,6 +2359,14 @@
   "title": "#2694: What a Sap!",
   "verdict": "air"
  },
+ "the-best-of-car-talk|c7e66c09-9bfa-4277-86a1-a290928263f7": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Car Talk",
+  "title": "#2697: Pull My Finger",
+  "verdict": "air"
+ },
  "the-best-of-car-talk|de8caa0d-8012-4ced-98f8-29d7637e0e23": {
   "at": "2026-11-21T21:46:05.493256+00:00",
   "by": "keywords",
@@ -2365,6 +2429,14 @@
   "reason": "clean",
   "show": "The Best of Coast to Coast AM",
   "title": "Episode 319: Voices from the Dead: The Mediumship of Estelle Roberts",
+  "verdict": "air"
+ },
+ "the-best-of-coast-to-coast-am|74fda95a-4f32-4be4-b4e1-b51900b02e0d": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Angelic Insights - Best of Coast to Coast AM - 12/6/26",
   "verdict": "air"
  },
  "the-best-of-coast-to-coast-am|789f389d-e027-47c7-9426-b50c00b2fd47": {
@@ -2989,6 +3061,14 @@
   "reason": "clean",
   "show": "Wood Talk | Woodworking",
   "title": "Bandsaw Blade Rules and Wives' Tales | WT619",
+  "verdict": "air"
+ },
+ "wood-talk-woodworking|6b1048e4887354fcc3722e73": {
+  "at": "2026-12-07T23:47:48.684297+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Wood Talk | Woodworking",
+  "title": "We Squish the Nuts | WT620",
   "verdict": "air"
  },
  "wood-talk-woodworking|http://archive.org/download/wt101-wt200/WT_195.mp3": {
