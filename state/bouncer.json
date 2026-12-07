@@ -167,6 +167,14 @@
   "title": "100 Objects #23: Coin From the Ship of Gold",
   "verdict": "air"
  },
+ "a-history-of-rock-music-in-500-songs|1f02e01f-aca8-5932-95f9-b56a35acaf4e": {
+  "at": "2026-12-07T02:29:15.077676+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "A History of Rock Music in 500 Songs",
+  "title": "Song 184: “The Captain’s Fat Theresa Shoes” by the GTOs",
+  "verdict": "air"
+ },
  "anatomy-of-murder|b5c1f8b9-8c41-4196-b263-3ebf13f539c6": {
   "at": "2026-11-26T21:59:45.389417+00:00",
   "by": "keywords",
@@ -293,6 +301,14 @@
   "reason": "clean",
   "show": "CBS Radio Mystery Theater | Old Time Radio",
   "title": "Ep0316 | \"The Lady is a Jinx\"",
+  "verdict": "air"
+ },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/635104.mp3": {
+  "at": "2026-12-07T02:29:15.077676+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep0192 | \"Turnabout is Foul Play\"",
   "verdict": "air"
  },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/635124.mp3": {
@@ -741,6 +757,14 @@
   "reason": "clean",
   "show": "Freakonomics Radio",
   "title": "What Now? with Trevor Noah | Michael Che: The Unspoken Rules of Comedy",
+  "verdict": "air"
+ },
+ "freakonomics-radio|http://www.wnyc.org/story/economics-sleep-part-2-rebroadcast/": {
+  "at": "2026-12-07T02:29:15.077676+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "The Economics of Sleep, Part 2 (Rebroadcast)",
   "verdict": "air"
  },
  "freakonomics-radio|http://www.wnyc.org/story/professor-hendryx-vs-big-coal/": {
@@ -1231,6 +1255,14 @@
   "title": "Episode #094 ... A Look at Suffering",
   "verdict": "air"
  },
+ "philosophize-this|826dc634-497a-11f0-9669-37e0a9f06b94": {
+  "at": "2026-12-07T02:29:15.077676+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #230 ... Hope as an Existentialism (Ernst Bloch)",
+  "verdict": "air"
+ },
  "philosophize-this|838eb5203873d964abf1b294620256ca": {
   "at": "2026-11-08T10:47:57.518019+00:00",
   "by": "keywords",
@@ -1645,6 +1677,14 @@
   "reason": "clean",
   "show": "Selected Shorts",
   "title": "Unexpected Guests",
+  "verdict": "air"
+ },
+ "selected-shorts|1ecc793c-cc22-4cdf-a59e-46487c193db3": {
+  "at": "2026-12-07T02:29:15.077676+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Too Hot For Radio: Austin Blaze \"Hail Mary\"",
   "verdict": "air"
  },
  "selected-shorts|3600b4ba-a423-451c-89a6-f3942ea1be9a": {
