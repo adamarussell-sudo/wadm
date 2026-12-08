@@ -327,6 +327,14 @@
   "title": "Ep0212 | \"The Follower\"",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/635127.mp3": {
+  "at": "2026-12-08T21:55:36.223716+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep0215 | \"The Night of the Wolf\"",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/635204.mp3": {
   "at": "2026-11-15T21:43:41.416504+00:00",
   "by": "keywords",
@@ -1135,6 +1143,14 @@
   "title": "Ep 777 - The Most Dangerous Games, by James Patterson and MrBeast (w/ The Worst Bestsellers)",
   "verdict": "air"
  },
+ "overdue|gid://art19-episode-locator/V0/7csAyOu6E6HUDJnpJ8D-zJHYo9ABuB4GloVbld9nTn4": {
+  "at": "2026-12-08T21:55:36.223716+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Overdue",
+  "title": "Ep 779 - Murder by Memory (Dorothy Gentleman #1), by Olivia Waite",
+  "verdict": "air"
+ },
  "overdue|gid://art19-episode-locator/V0/9Cv95F1l11R9aS1edbhdsHSUhObuF6PgEvQJWUSCgDM": {
   "at": "2026-11-19T21:55:18.477913+00:00",
   "by": "keywords",
@@ -1903,6 +1919,14 @@
   "title": "Too Hot For Radio: Ottessa Moshfegh \"The Weirdos\"",
   "verdict": "air"
  },
+ "selected-shorts|cae337f2-0d16-4338-9546-4937ad0653bf": {
+  "at": "2026-12-08T21:55:36.223716+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Too Hot For Radio: Jonathan Lethem \"The King of Sentences\"",
+  "verdict": "air"
+ },
  "selected-shorts|d218d338-1ee5-4e0b-8acf-41e70e595779": {
   "at": "2026-11-27T22:00:27.852832+00:00",
   "by": "keywords",
@@ -2327,6 +2351,14 @@
   "title": "#2112 - Allah’s Futile Sword, Peptides, And How To Judge A Culture FT. Trevor Kruder | Part 2",
   "verdict": "air"
  },
+ "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/g98e3zHuTKNKYgh1jU_33-H7awhaQ9lJy_Dhg7NSeCo": {
+  "at": "2026-12-08T21:55:36.223716+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Adam and Dr. Drew Show",
+  "title": "Classic #810 I'm Not Done Insulting Women",
+  "verdict": "air"
+ },
  "the-best-of-car-talk|07e2dbbf-e546-4a6a-a3df-6ce8f0db2024": {
   "at": "2026-11-06T11:05:55.458070+00:00",
   "by": "keywords",
@@ -2349,6 +2381,14 @@
   "reason": "clean",
   "show": "The Best of Car Talk",
   "title": "#2691: The Philly Slide",
+  "verdict": "air"
+ },
+ "the-best-of-car-talk|5e63dfc5-0753-4bf6-ae64-174e7553876f": {
+  "at": "2026-12-08T21:55:36.223716+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Car Talk",
+  "title": "#2698: In Praise of the Heat Shield",
   "verdict": "air"
  },
  "the-best-of-car-talk|644fafcb-25a8-4129-a375-7200c5480ca0": {
