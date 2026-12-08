@@ -59,7 +59,7 @@
   "apple_id": 1438054347,
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/c6/02/8a/c6028ab7-bffd-db83-53e4-34a4ea9bef21/mza_16944101310108746053.jpg/600x600bb.jpg",
   "artist": "Team Coco & Earwolf",
-  "checked": "2026-11-06T11:05:55.458070+00:00",
+  "checked": "2026-12-08T07:05:25.957694+00:00",
   "feed": "https://feeds.simplecast.com/dHoohVNH",
   "name": "Conan O’Brien Needs A Friend"
  },
@@ -75,7 +75,7 @@
   "apple_id": 1549789559,
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e2/0d/07/e20d0754-a254-9eab-9fe5-01ff43f06401/mza_11849502499143458840.jpg/600x600bb.jpg",
   "artist": "Ricky Fitzpatrick",
-  "checked": "2026-11-03T21:50:09.193510+00:00",
+  "checked": "2026-12-08T07:05:25.957694+00:00",
   "feed": "https://anchor.fm/s/3ac8776c/podcast/rss",
   "name": "Everyday Woodworking"
  },
@@ -115,8 +115,8 @@
   "apple_id": 1347973549,
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/73/99/7f739968-f65e-f679-d1fd-c727118c69f0/mza_17156407142775783271.jpg/600x600bb.jpg",
   "artist": "Chris Williamson",
-  "checked": "2026-11-01T21:40:38.438238+00:00",
-  "feed": "https://feeds.megaphone.fm/SIXMSB5088139739",
+  "checked": "2026-12-08T07:05:25.957694+00:00",
+  "feed": "https://feeds.megaphone.fm/modernwisdom",
   "name": "Modern Wisdom"
  },
  "myths-and-legends": {
@@ -159,7 +159,7 @@
   "apple_id": 290783428,
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/85/df/53/85df5334-0fae-28a9-2bc4-b97b81061d0e/mza_10839245066228881011.jpg/600x600bb.jpg",
   "artist": "NPR",
-  "checked": "2026-11-06T21:44:52.389383+00:00",
+  "checked": "2026-12-08T07:05:25.957694+00:00",
   "feed": "https://feeds.npr.org/510289/podcast.xml",
   "name": "Planet Money"
  },

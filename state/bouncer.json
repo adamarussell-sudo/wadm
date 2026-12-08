@@ -631,6 +631,14 @@
   "title": "For the Love of Butts",
   "verdict": "air"
  },
+ "conan-o-brien-needs-a-friend|ebf457ab-ca22-45e5-acc8-147ceb4d5914": {
+  "at": "2026-12-08T07:05:25.957694+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Conan O'Brien Needs A Friend",
+  "title": "Timothy Olyphant Live from the SiriusXM Garage",
+  "verdict": "air"
+ },
  "crime-junkie|015d27fc-7ec8-4809-b2a9-50c06e266f2a": {
   "at": "2026-12-01T22:47:43.865870+00:00",
   "by": "keywords",
@@ -685,6 +693,14 @@
   "reason": "clean",
   "show": "Everyday Woodworking",
   "title": "Tools I Can't Live Without #1",
+  "verdict": "air"
+ },
+ "everyday-woodworking|cb3d6b2c-4daf-4f2c-8dc4-4f9825f06696": {
+  "at": "2026-12-08T07:05:25.957694+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Everyday Woodworking",
+  "title": "Thoughts From the Parent Pickup Line #1",
   "verdict": "air"
  },
  "everyday-woodworking|fda8e974-f7aa-4211-a9d2-2528d3052aa3": {
@@ -933,6 +949,14 @@
   "reason": "clean",
   "show": "Modern Wisdom",
   "title": "Expelled, Arrested & Somehow Winning At Life - James Smith - #1170",
+  "verdict": "air"
+ },
+ "modern-wisdom|8ba56cb2-2c77-11f1-8d64-6f631d32b6e6": {
+  "at": "2026-12-08T07:05:25.957694+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Modern Wisdom",
+  "title": "Red Rising: An Excessive Deep Dive With The Author - Pierce Brown - #1186",
   "verdict": "air"
  },
  "modern-wisdom|8d05ca12-2c76-11f1-aef9-e7c1736a5614": {
@@ -1551,6 +1575,14 @@
   "title": "How to steal a truckload of bourbon and not get caught",
   "verdict": "air"
  },
+ "planet-money|a9266ebd-d7eb-4685-a991-962682f71dfc": {
+  "at": "2026-12-08T07:05:25.957694+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "Dollarizing Argentina",
+  "verdict": "air"
+ },
  "planet-money|c1a4114a-d661-4e44-8e4b-6f0c0833878c": {
   "at": "2026-11-28T10:55:32.412352+00:00",
   "by": "keywords",
@@ -1813,6 +1845,14 @@
   "reason": "clean",
   "show": "Selected Shorts",
   "title": "Tim Curry Performs \"Ziggurat\" by Stephen O'Connor",
+  "verdict": "air"
+ },
+ "selected-shorts|8cd21635-b600-473d-8e2c-674d16e2a258": {
+  "at": "2026-12-08T07:05:25.957694+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Bonus: A.M. Homes interviews Margaret Atwood",
   "verdict": "air"
  },
  "selected-shorts|9190d595-22d2-48f6-b471-23a0b47d64e4": {
