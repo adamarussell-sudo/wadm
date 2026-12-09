@@ -143,6 +143,14 @@
   "title": "“I Can’t Make You Love Me” — Bonnie Raitt",
   "verdict": "air"
  },
+ "99-invisible|4a118c00-1da3-4098-8679-1cf7c8cc9da3": {
+  "at": "2026-12-09T05:40:20.246179+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "99% Invisible",
+  "title": "Are They Dead Yet?",
+  "verdict": "air"
+ },
  "99-invisible|56d61977-58fe-46f3-a70d-46ec6069dab1": {
   "at": "2026-11-09T21:52:53.349527+00:00",
   "by": "keywords",
@@ -647,6 +655,14 @@
   "title": "Timothy Olyphant Live from the SiriusXM Garage",
   "verdict": "air"
  },
+ "conan-o-brien-needs-a-friend|ff8ec99a-b45c-42b6-bdb5-7d2601f94ec4": {
+  "at": "2026-12-09T05:40:20.246179+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Conan O'Brien Needs A Friend",
+  "title": "Adam Driver (2026)",
+  "verdict": "air"
+ },
  "crime-junkie|015d27fc-7ec8-4809-b2a9-50c06e266f2a": {
   "at": "2026-12-01T22:47:43.865870+00:00",
   "by": "keywords",
@@ -949,6 +965,14 @@
   "reason": "clean",
   "show": "In Our Time",
   "title": "Archive: Citizen Kane",
+  "verdict": "air"
+ },
+ "in-our-time|urn:bbc:podcast:p0plmh9b": {
+  "at": "2026-12-09T05:40:20.246179+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "In Our Time",
+  "title": "Archive: Karma",
   "verdict": "air"
  },
  "modern-wisdom|08220162-2c76-11f1-89ce-77c6815fa6ce": {
@@ -1981,6 +2005,14 @@
   "reason": "clean",
   "show": "Shop Talk Live - Fine Woodworking",
   "title": "STL288: Never met a vise he didn't like",
+  "verdict": "air"
+ },
+ "shop-talk-live-fine-woodworking|57d2499e-3931-4d7f-8b9d-5170e529a884": {
+  "at": "2026-12-09T05:40:20.246179+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Shop Talk Live - Fine Woodworking",
+  "title": "STL: MTC-Not how it's always been done",
   "verdict": "air"
  },
  "shop-talk-live-fine-woodworking|7faa715c-6a37-4afa-9dce-963f46959f84": {
