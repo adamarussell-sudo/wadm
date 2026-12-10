@@ -495,6 +495,14 @@
   "title": "CBS Radio Mystery Theater_78-10-20_(0908)_The Outside Girl",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978530": {
+  "at": "2026-12-10T00:52:09.170262+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_78-11-22_(0921)_The Grey Slapper",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978633": {
   "at": "2026-11-18T21:56:34.464453+00:00",
   "by": "keywords",
@@ -789,6 +797,14 @@
   "reason": "clean",
   "show": "Freakonomics Radio",
   "title": "695. Can the U.S. Close Its Fertility Gap?",
+  "verdict": "air"
+ },
+ "freakonomics-radio|d5705f7b-ef5d-4eac-8029-dc5cfc1df71a": {
+  "at": "2026-12-10T00:52:09.170262+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "592. How to Make the Coolest Show on Broadway",
   "verdict": "air"
  },
  "freakonomics-radio|da4696bf-228f-465b-8bcd-ac3bff8f48ed": {
@@ -2495,6 +2511,14 @@
   "title": "Demons - Best of Coast to Coast AM - 11/18/26",
   "verdict": "air"
  },
+ "the-best-of-coast-to-coast-am|2c34b4ff-fe4b-4965-82d8-b51b00ad5b94": {
+  "at": "2026-12-10T00:52:09.170262+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "UFO Disclosure - Best of Coast to Coast AM - 12/8/26",
+  "verdict": "air"
+ },
  "the-best-of-coast-to-coast-am|316a6667-c1f6-4406-883f-b50100b1ca7b": {
   "at": "2026-11-13T21:51:57.590521+00:00",
   "by": "keywords",
@@ -2895,6 +2919,14 @@
   "title": "27 – A Tour of the M&T Headquarters",
   "verdict": "air"
  },
+ "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/1080750718": {
+  "at": "2026-12-10T00:52:09.170262+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Mortise & Tenon Podcast",
+  "title": "30 – Tool Epiphanies",
+  "verdict": "air"
+ },
  "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/1221909820": {
   "at": "2026-11-26T11:03:24.629071+00:00",
   "by": "keywords",
@@ -3198,6 +3230,14 @@
   "show": "WSJ Your Money Briefing",
   "title": "Buying a Home in 2025: How Tariffs and Labor Shortages Could Impact the Market",
   "verdict": "bounce"
+ },
+ "wsj-your-money-briefing|45a01454-1447-11f0-954d-a37cd0d31a00": {
+  "at": "2026-12-10T00:52:09.170262+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "WSJ Your Money Briefing",
+  "title": "Yes, It’s Still a Bad Idea to Cheat on Your Taxes",
+  "verdict": "air"
  },
  "wsj-your-money-briefing|49ADF683-3ABC-470A-A397-011BC70292F0": {
   "at": "2026-11-14T21:41:49.110119+00:00",
