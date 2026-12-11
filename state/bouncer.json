@@ -679,6 +679,14 @@
   "title": "For the Love of Butts",
   "verdict": "air"
  },
+ "conan-o-brien-needs-a-friend|d5c52bb9-bc3b-46c7-aadd-757d03391a96": {
+  "at": "2026-12-11T10:53:23.102821+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Conan O'Brien Needs A Friend",
+  "title": "Conan Must Go: Anna (Thailand)",
+  "verdict": "air"
+ },
  "conan-o-brien-needs-a-friend|ebf457ab-ca22-45e5-acc8-147ceb4d5914": {
   "at": "2026-12-08T07:05:25.957694+00:00",
   "by": "keywords",
@@ -853,6 +861,14 @@
   "reason": "clean",
   "show": "Freakonomics Radio",
   "title": "What Now? with Trevor Noah | Michael Che: The Unspoken Rules of Comedy",
+  "verdict": "air"
+ },
+ "freakonomics-radio|http://www.wnyc.org/articles/freakonomics-podcast/2013/mar/13/parking-hell/": {
+  "at": "2026-12-11T10:53:23.102821+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "118. Parking Is Hell",
   "verdict": "air"
  },
  "freakonomics-radio|http://www.wnyc.org/story/economics-sleep-part-2-rebroadcast/": {
@@ -1133,6 +1149,14 @@
   "reason": "clean",
   "show": "Order of Man",
   "title": "Do You Ever Feel Called to Do More? | FRIDAY FIELD NOTES",
+  "verdict": "air"
+ },
+ "order-of-man|4de87e11-2dea-4104-ae06-b6934731dbd1": {
+  "at": "2026-12-11T10:53:23.102821+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Order of Man",
+  "title": "When \"Kindness\" Becomes Cruelty | FRIDAY FIELD NOTES",
   "verdict": "air"
  },
  "order-of-man|67bd00bd-8e46-416a-8a53-7c7fe3e8f651": {
@@ -2039,6 +2063,14 @@
   "title": "Meg Wolitzer Talks with Denis O'Hare",
   "verdict": "air"
  },
+ "selected-shorts|ddc902db-17da-4f7e-95f1-e444d37feac0": {
+  "at": "2026-12-11T10:53:23.102821+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Meg Wolitzer Talks to Author Michael Cunningham",
+  "verdict": "air"
+ },
  "selected-shorts|e43f98f4-a8c3-4e29-a533-e8533d3fb90e": {
   "at": "2026-12-04T19:00:13.681383+00:00",
   "by": "keywords",
@@ -2757,6 +2789,14 @@
   "reason": "clean",
   "show": "The Cal Newport Show",
   "title": "Why is Google Holding Schools Hostage?",
+  "verdict": "air"
+ },
+ "the-cal-newport-show|3fb60de6-f3fc-11f1-b774-b3b4a07e056c": {
+  "at": "2026-12-11T10:53:23.102821+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Cal Newport Show",
+  "title": "Students Are Resisting AI. (This Matters.)",
   "verdict": "air"
  },
  "the-cal-newport-show|4429b5fe-f013-11f1-9fb6-635f72570768": {
