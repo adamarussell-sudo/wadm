@@ -463,6 +463,14 @@
   "title": "CBS Radio Mystery Theater_75-06-23_(0296)_The Mills Of The Gods",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977915": {
+  "at": "2026-12-12T03:18:33.894213+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_77-02-21_(0604)_Orient Express (1)",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977979": {
   "at": "2026-12-06T02:17:46.853104+00:00",
   "by": "keywords",
@@ -581,6 +589,14 @@
   "reason": "clean",
   "show": "Cocaine & Rhinestones: The History of Country Music",
   "title": "CR006 - The Louvin Brothers: Running Wild",
+  "verdict": "air"
+ },
+ "cocaine-rhinestones-the-history-of-country-music|http://cocaineandrhinestones.com/?p=38": {
+  "at": "2026-12-12T03:18:33.894213+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Cocaine & Rhinestones: The History of Country Music",
+  "title": "CR008 - Harper Valley PTA, Part 2: Jeannie C. Riley",
   "verdict": "air"
  },
  "cocaine-rhinestones-the-history-of-country-music|http://cocaineandrhinestones.com/?p=42": {
@@ -2263,6 +2279,14 @@
   "title": "\"Peter Farrelly\"",
   "verdict": "air"
  },
+ "smartless|46dfc1b0-5005-49b2-b424-47db708db00b": {
+  "at": "2026-12-12T03:18:33.894213+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "\"RE-RELEASE: Ben Stiller\"",
+  "verdict": "air"
+ },
  "smartless|5d6bb731-1810-4e8a-ba59-5b52b15a8fbb": {
   "at": "2026-11-08T10:47:57.518019+00:00",
   "by": "keywords",
@@ -2727,6 +2751,14 @@
   "title": "Episode 316: How to PREVENT or CREATE Paranormal Activity!",
   "verdict": "air"
  },
+ "the-best-of-coast-to-coast-am|d409f3cc-be9f-4b94-8fed-b51d00ae2fef": {
+  "at": "2026-12-12T03:18:33.894213+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "John Lennon - Best of Coast to Coast AM - 12/10/26",
+  "verdict": "air"
+ },
  "the-best-of-coast-to-coast-am|eaca8f04-ad07-489c-8f3b-b51700ad68e3": {
   "at": "2026-12-06T02:17:46.853104+00:00",
   "by": "keywords",
@@ -2949,6 +2981,14 @@
   "reason": "clean",
   "show": "The Diary Of A CEO with Steven Bartlett",
   "title": "Most Replayed Moment: Emma Grede - My Hidden Advantage As A Self-Made Founder",
+  "verdict": "air"
+ },
+ "the-diary-of-a-ceo-with-steven-bartlett|flightcast:01M8YKEEQV24F16PJT79QN6CXG": {
+  "at": "2026-12-12T03:18:33.894213+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Diary Of A CEO with Steven Bartlett",
+  "title": "Most Replayed Moment: How To Get Ahead Before The New Year Even Starts! James Clear",
   "verdict": "air"
  },
  "the-journal|72853ebc-d89b-11f1-b8d4-ef1a71586f64": {
