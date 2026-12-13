@@ -935,6 +935,14 @@
   "title": "255. Ten Ideas to Make Politics Less Rotten",
   "verdict": "bounce"
  },
+ "freakonomics-radio|http://www.wnyc.org/story/three-hardest-words-english-language/": {
+  "at": "2026-12-13T09:05:44.193796+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "167. The Three Hardest Words in the English Language",
+  "verdict": "air"
+ },
  "freakonomics-radio|http://www.wnyc.org/story/your-brain-podcasts/": {
   "at": "2026-11-15T10:49:28.079082+00:00",
   "by": "keywords",
@@ -1983,6 +1991,14 @@
   "title": "Picture Perfect",
   "verdict": "air"
  },
+ "selected-shorts|5ec80c58-355d-464d-bd79-a95d647b4a62": {
+  "at": "2026-12-13T09:05:44.193796+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Bonus: Meg Wolitzer Talks with Judy Blume",
+  "verdict": "air"
+ },
  "selected-shorts|60c4d55f-1cee-4297-8951-a93733135287": {
   "at": "2026-12-06T18:42:48.759094+00:00",
   "by": "keywords",
@@ -2183,6 +2199,14 @@
   "title": "STL288: Never met a vise he didn't like",
   "verdict": "air"
  },
+ "shop-talk-live-fine-woodworking|415e6467-25ba-417a-8c9f-8ad7c3787da7": {
+  "at": "2026-12-13T09:05:44.193796+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Shop Talk Live - Fine Woodworking",
+  "title": "STL381: Catching up with Christian Becksvoort!",
+  "verdict": "air"
+ },
  "shop-talk-live-fine-woodworking|57d2499e-3931-4d7f-8b9d-5170e529a884": {
   "at": "2026-12-09T05:40:20.246179+00:00",
   "by": "keywords",
@@ -2237,6 +2261,14 @@
   "reason": "clean",
   "show": "ShopNotes Podcast",
   "title": "ShopNotes Podcast E159: So Much Material There",
+  "verdict": "air"
+ },
+ "shopnotes-podcast|77655610-f4b6-11f1-b219-73ad1da638c5": {
+  "at": "2026-12-13T09:05:44.193796+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "ShopNotes Podcast",
+  "title": "ShopNotes Podcast E295: Stick Your Finger In the Doghole",
   "verdict": "air"
  },
  "shopnotes-podcast|8764cff6-60bf-11ef-a409-2f09a79b504c": {
@@ -3197,6 +3229,14 @@
   "reason": "clean",
   "show": "The Mortise & Tenon Podcast",
   "title": "63 – A Critique of David Pye",
+  "verdict": "air"
+ },
+ "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/1583088419": {
+  "at": "2026-12-13T09:05:44.193796+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Mortise & Tenon Podcast",
+  "title": "64 – “Fruitful Seasons of Work”",
   "verdict": "air"
  },
  "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/2022217393": {
