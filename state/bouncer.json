@@ -247,6 +247,14 @@
   "title": "Ep0852 | \"Dr. Jekyll and Mrs. Hyde\"",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634613.mp3": {
+  "at": "2026-12-13T01:58:36.975081+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep0701 | \"To Be a Rose\"",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634727.mp3": {
   "at": "2026-11-13T21:51:57.590521+00:00",
   "by": "keywords",
@@ -797,6 +805,14 @@
   "reason": "clean",
   "show": "Everyday Woodworking",
   "title": "Do You Need A CNC?",
+  "verdict": "air"
+ },
+ "freakonomics-radio|06e12161-f934-4800-88e0-a796e7123789": {
+  "at": "2026-12-13T01:58:36.975081+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "699. Is a Chatbot as Good as a Therapist?",
   "verdict": "air"
  },
  "freakonomics-radio|17f79d45-e41c-478e-b687-b671a058dd7d": {
@@ -2063,6 +2079,14 @@
   "title": "From a Distance",
   "verdict": "air"
  },
+ "selected-shorts|ba3ef943-fcbd-43c9-87e6-c0adaf64bbfc": {
+  "at": "2026-12-13T01:58:36.975081+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Too Hot For Radio: Erin Somers \"Washing Up\"",
+  "verdict": "air"
+ },
  "selected-shorts|bbfeedcd-987d-41d0-bcf4-6ee23aff8e2a": {
   "at": "2026-11-12T21:51:50.609776+00:00",
   "by": "keywords",
@@ -2437,6 +2461,14 @@
   "reason": "clean",
   "show": "SmartLess",
   "title": "\"Will Forte\"",
+  "verdict": "air"
+ },
+ "smartless|gid://art19-episode-locator/V0/HsdJl6iUhTVj4iR-KWGfuJ8ZFIOYSDP1d4mtPDIdhm4": {
+  "at": "2026-12-13T01:58:36.975081+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "“Eddie Vedder”",
   "verdict": "air"
  },
  "smartless|gid://art19-episode-locator/V0/mwq1sLvf_xQBkonNEb1pktBNt2WgIJN23vZo7TN5Cpo": {
@@ -3405,6 +3437,14 @@
   "reason": "clean",
   "show": "Wood Talk | Woodworking",
   "title": "We Squish the Nuts | WT620",
+  "verdict": "air"
+ },
+ "wood-talk-woodworking|http://archive.org/download/wt089/WT_065.mp3": {
+  "at": "2026-12-13T01:58:36.975081+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Wood Talk | Woodworking",
+  "title": "What to Spend on Chisels | 65",
   "verdict": "air"
  },
  "wood-talk-woodworking|http://archive.org/download/wt101-wt200/WT_195.mp3": {
