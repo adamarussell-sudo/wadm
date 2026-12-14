@@ -135,7 +135,7 @@
  },
  "overdue": {
   "art": null,
-  "checked": "2026-12-08T21:55:36.223716+00:00",
+  "checked": "2026-12-14T01:52:14.785322+00:00",
   "feed": "https://rss.art19.com/overdue",
   "name": "Overdue"
  },
@@ -325,7 +325,7 @@
   "apple_id": 1375568988,
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/15/72/c4/1572c4aa-0a61-4fab-ff39-688354ad5931/mza_13587565036420406085.png/600x600bb.jpg",
   "artist": "TRIGGERnometry",
-  "checked": "2026-11-04T21:52:38.526490+00:00",
+  "checked": "2026-12-14T01:52:14.785322+00:00",
   "feed": "https://feeds.megaphone.fm/AALT9618167458",
   "name": "TRIGGERnometry"
  },

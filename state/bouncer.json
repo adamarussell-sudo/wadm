@@ -535,6 +535,14 @@
   "title": "CBS Radio Mystery Theater_79-06-18_(0989)_The Unquiet Tomb",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/40425494": {
+  "at": "2026-12-14T01:52:14.785322+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_79-10-08_(1019)_Wilhemina Wilson",
+  "verdict": "air"
+ },
  "cocaine-rhinestones-the-history-of-country-music|1a04bcf0-c99a-42e7-8d77-474aa6afad82": {
   "at": "2026-11-18T11:08:49.337486+00:00",
   "by": "keywords",
@@ -1303,6 +1311,14 @@
   "title": "Ep 777 - The Most Dangerous Games, by James Patterson and MrBeast (w/ The Worst Bestsellers)",
   "verdict": "air"
  },
+ "overdue|gid://art19-episode-locator/V0/5bmBFxizQZulWPpuavMTB5D_dJbnXQ6fnKxgx8H5ZjQ": {
+  "at": "2026-12-14T01:52:14.785322+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Overdue",
+  "title": "The Sillymarillion Ep 06 - Homeward Bound: The Incredible Journey through Middle-Earth (J.R.R. Tolkien's The Silmarillion)",
+  "verdict": "air"
+ },
  "overdue|gid://art19-episode-locator/V0/7csAyOu6E6HUDJnpJ8D-zJHYo9ABuB4GloVbld9nTn4": {
   "at": "2026-12-08T21:55:36.223716+00:00",
   "by": "keywords",
@@ -1669,6 +1685,14 @@
   "reason": "clean",
   "show": "Picture This: Photography Podcast",
   "title": "Why I Broke My Camera",
+  "verdict": "air"
+ },
+ "picture-this-photography-podcast|c4fb832b-78b6-46a8-bc24-d882de5fb483": {
+  "at": "2026-12-14T01:52:14.785322+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Picture This: Photography Podcast",
+  "title": "Misleading specs trick camera buyers!",
   "verdict": "air"
  },
  "picture-this-photography-podcast|c5b797df-8e00-451e-b91e-925f93e64991": {
@@ -2759,6 +2783,14 @@
   "title": "The Age of Aquarius - Best of Coast to Coast AM - 11/25/26",
   "verdict": "air"
  },
+ "the-best-of-coast-to-coast-am|43c4d62c-fff2-4005-9298-b51f00a8563b": {
+  "at": "2026-12-14T01:52:14.785322+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Eddie Munster - Best of Coast to Coast AM - 12/12/26",
+  "verdict": "air"
+ },
  "the-best-of-coast-to-coast-am|4459d329-0a76-4179-a281-b4fd00b59cc0": {
   "at": "2026-11-09T21:52:53.349527+00:00",
   "by": "keywords",
@@ -3382,6 +3414,14 @@
   "show": "TRIGGERnometry",
   "title": "\"The Radical Right Is More Reasonable Than the Moderate Left\" – Steven Crowder",
   "verdict": "bounce"
+ },
+ "triggernometry|e0e094f8-f56d-11f1-b2d2-23e9ade9f51d": {
+  "at": "2026-12-14T01:52:14.785322+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "TRIGGERnometry",
+  "title": "\"Social Media Executives Belong in Hell!\" - Jonathan Haidt",
+  "verdict": "air"
  },
  "triggernometry|ebfdbeac-d45b-11f1-8043-cbba740735e0": {
   "at": "2026-11-04T21:52:38.526490+00:00",
