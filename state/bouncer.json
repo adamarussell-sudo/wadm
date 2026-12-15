@@ -23,6 +23,14 @@
   "title": "The Songs We Didn’t Do (Everyone Yells At Rob)",
   "verdict": "air"
  },
+ "60-songs-that-explain-the-90s|4074cc20-f354-11f1-950d-dbeeef4ebf66": {
+  "at": "2026-12-15T07:36:47.239887+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "60 Songs That Explain the '90s",
+  "title": "Elliott Smith — “Between the Bars”",
+  "verdict": "air"
+ },
  "60-songs-that-explain-the-90s|703e0ae0-dd5e-11f1-8000-b3266eb28b84": {
   "at": "2026-11-11T22:19:39.752401+00:00",
   "by": "keywords",
@@ -189,6 +197,14 @@
   "reason": "clean",
   "show": "A History of Rock Music in 500 Songs",
   "title": "Song 184: “The Captain’s Fat Theresa Shoes” by the GTOs",
+  "verdict": "air"
+ },
+ "a-history-of-rock-music-in-500-songs|6ec28d94-1ac2-578c-8bc2-3de6c50d3b8b": {
+  "at": "2026-12-15T07:36:47.239887+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "A History of Rock Music in 500 Songs",
+  "title": "Song 186: “Frownland” by Captain Beefheart and His Magic Band",
   "verdict": "air"
  },
  "anatomy-of-murder|b5c1f8b9-8c41-4196-b263-3ebf13f539c6": {
@@ -1415,6 +1431,14 @@
   "title": "Episode #186 ... Are we heading for a digital prison? - Panopticon (Foucault, Bentham, Cave)",
   "verdict": "air"
  },
+ "philosophize-this|2d1a909e-94e3-4a35-8935-dee7c299a16a": {
+  "at": "2026-12-15T07:36:47.239887+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #161 ... Karl Popper - The Open Society and Its Enemies",
+  "verdict": "air"
+ },
  "philosophize-this|35dfbca8-7f60-11ef-a739-87898f2411d2": {
   "at": "2026-11-05T21:51:43.918012+00:00",
   "by": "keywords",
@@ -2559,6 +2583,14 @@
   "title": "“Eddie Vedder”",
   "verdict": "air"
  },
+ "smartless|gid://art19-episode-locator/V0/b_inDRA6_0GZbS1zQVg6OPv8ntneWjTGOobY3LONhPE": {
+  "at": "2026-12-15T07:36:47.239887+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "“Jimmy Kimmel: LIVE in Los Angeles”",
+  "verdict": "air"
+ },
  "smartless|gid://art19-episode-locator/V0/mwq1sLvf_xQBkonNEb1pktBNt2WgIJN23vZo7TN5Cpo": {
   "at": "2026-12-04T07:08:07.154784+00:00",
   "by": "keywords",
@@ -2685,6 +2717,30 @@
   "reason": "clean",
   "show": "The Adam and Dr. Drew Show",
   "title": "Classic #810 I'm Not Done Insulting Women",
+  "verdict": "air"
+ },
+ "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/h6At5HotwRI2kC8sxAUcvo7EPqvqb1ugQL4k2m_lEcs": {
+  "at": "2026-12-15T07:36:47.239887+00:00",
+  "by": "keywords",
+  "reason": "mentions election",
+  "show": "The Adam and Dr. Drew Show",
+  "title": "Classic #1342 Supermajority of Pussies",
+  "verdict": "bounce"
+ },
+ "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/pMDtBicMzf870h07I7ISDnwqd5vWKudHKS7U5a3XwXE": {
+  "at": "2026-12-15T07:36:47.239887+00:00",
+  "by": "keywords",
+  "reason": "mentions biden",
+  "show": "The Adam and Dr. Drew Show",
+  "title": "#2116 - Beware of the B’s | Part 2",
+  "verdict": "bounce"
+ },
+ "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/qE19keHDLfxmgh2U-FNEJctDjWtKNk9P8h23rDCI7bU": {
+  "at": "2026-12-15T07:36:47.239887+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Adam and Dr. Drew Show",
+  "title": "#2116 - Feminist Armageddon | Part 1",
   "verdict": "air"
  },
  "the-best-of-car-talk|07e2dbbf-e546-4a6a-a3df-6ce8f0db2024": {
