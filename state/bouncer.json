@@ -511,6 +511,14 @@
   "title": "CBS Radio Mystery Theater_77-02-21_(0604)_Orient Express (1)",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977963": {
+  "at": "2026-12-16T19:54:19.425205+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_77-04-29_(0643)_Wuthering Heights (1)",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977979": {
   "at": "2026-12-06T02:17:46.853104+00:00",
   "by": "keywords",
@@ -605,6 +613,14 @@
   "reason": "clean",
   "show": "Cocaine & Rhinestones: The History of Country Music",
   "title": "CR023/PH09 - Loneliness Surrounds: Virginia Wynette Pugh",
+  "verdict": "air"
+ },
+ "cocaine-rhinestones-the-history-of-country-music|ead3ed5e-3701-47a4-8934-4365856a16e1": {
+  "at": "2026-12-16T19:54:19.425205+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Cocaine & Rhinestones: The History of Country Music",
+  "title": "CR029/PH15 - Hell Stays Open All Night Long: George Jones, Phase III",
   "verdict": "air"
  },
  "cocaine-rhinestones-the-history-of-country-music|http://cocaineandrhinestones.com/?p=23": {
@@ -1583,6 +1599,14 @@
   "title": "Episode #024 ... Montaigne",
   "verdict": "air"
  },
+ "philosophize-this|9ae7a1947d833e176251851492d0853e": {
+  "at": "2026-12-16T19:54:19.425205+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #039 ... The Limits of Empiricism",
+  "verdict": "air"
+ },
  "philosophize-this|9eaf32f8-ee90-11f1-a294-17ede445f8a1": {
   "at": "2026-12-03T20:59:59.101370+00:00",
   "by": "keywords",
@@ -1885,6 +1909,14 @@
   "reason": "clean",
   "show": "Planet Money",
   "title": "How to steal a truckload of bourbon and not get caught",
+  "verdict": "air"
+ },
+ "planet-money|a167f2e9-a775-4190-b2c6-06fc39884eca": {
+  "at": "2026-12-16T19:54:19.425205+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "The rise of gift guides and the shop slop industrial complex",
   "verdict": "air"
  },
  "planet-money|a9266ebd-d7eb-4685-a991-962682f71dfc": {
@@ -3005,6 +3037,14 @@
   "reason": "clean",
   "show": "The Best of Coast to Coast AM",
   "title": "Egyptian Pyramids - Best of Coast to Coast AM - 11/3/26",
+  "verdict": "air"
+ },
+ "the-best-of-coast-to-coast-am|94778e4e-f584-467b-ac7b-b52200f60d75": {
+  "at": "2026-12-16T19:54:19.425205+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Episode 321: The Mystery of COMEDY: Stand-Up Steven Randolph!",
   "verdict": "air"
  },
  "the-best-of-coast-to-coast-am|a6aa8bcd-b0aa-444b-b05a-b51500ac4df9": {
