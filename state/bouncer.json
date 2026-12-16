@@ -279,6 +279,14 @@
   "title": "Ep0615 | \"Till Death Do Us Part\"",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634730.mp3": {
+  "at": "2026-12-16T04:44:15.372265+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep0618 | \"Jobo\"",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634735.mp3": {
   "at": "2026-11-03T21:50:09.193510+00:00",
   "by": "keywords",
@@ -1239,6 +1247,14 @@
   "title": "Do You Ever Feel Called to Do More? | FRIDAY FIELD NOTES",
   "verdict": "air"
  },
+ "order-of-man|1d8e78a4-cf00-4792-b2dc-13b3855dcea6": {
+  "at": "2026-12-16T04:44:15.372265+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Order of Man",
+  "title": "BRANDON MANCINE | How to Harness Your Strength",
+  "verdict": "air"
+ },
  "order-of-man|4de87e11-2dea-4104-ae06-b6934731dbd1": {
   "at": "2026-12-11T10:53:23.102821+00:00",
   "by": "keywords",
@@ -2039,6 +2055,14 @@
   "title": "Bonus: Etgar Keret and Ira Glass",
   "verdict": "air"
  },
+ "selected-shorts|3cebd9a7-5582-41ed-a7b9-6e3e77c65351": {
+  "at": "2026-12-16T04:44:15.372265+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Too Hot for Radio: Elissa Bassist \"My Imaginary Wet Hot American Summer\"",
+  "verdict": "air"
+ },
  "selected-shorts|3e979e21-5cec-41da-a4da-781e9b7264e7": {
   "at": "2026-11-02T21:45:19.455287+00:00",
   "by": "keywords",
@@ -2815,6 +2839,14 @@
   "title": "#2689: Miles Per Geek",
   "verdict": "air"
  },
+ "the-best-of-car-talk|a1d54f52-13e3-4a51-99c0-db248f5de35b": {
+  "at": "2026-12-16T04:44:15.372265+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Car Talk",
+  "title": "#26100: Click and Clack Join the Army",
+  "verdict": "air"
+ },
  "the-best-of-car-talk|c4fc536f-cf21-4dd4-9fc6-17ca53528d70": {
   "at": "2026-11-24T10:59:28.472103+00:00",
   "by": "keywords",
@@ -3455,6 +3487,14 @@
   "title": "\"The Winning Message in Politics Is Envy\" – Adam Carolla",
   "verdict": "air"
  },
+ "triggernometry|56b932ea-f580-11f1-8641-57e80f6bed1f": {
+  "at": "2026-12-16T04:44:15.372265+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "TRIGGERnometry",
+  "title": "Off the Fence Reacts to Konstantin's Communism Debate & New Israeli PM",
+  "verdict": "air"
+ },
  "triggernometry|5768431e-e042-11f1-af32-7b2d91a10b40": {
   "at": "2026-11-15T10:49:28.079082+00:00",
   "by": "keywords",
@@ -3509,6 +3549,14 @@
   "reason": "mentions trump, woke",
   "show": "TRIGGERnometry",
   "title": "\"The Radical Right Is More Reasonable Than the Moderate Left\" – Steven Crowder",
+  "verdict": "bounce"
+ },
+ "triggernometry|cf24be2c-f7cc-11f1-96c5-8b18248733a4": {
+  "at": "2026-12-16T04:44:15.372265+00:00",
+  "by": "keywords",
+  "reason": "mentions immigration, politics",
+  "show": "TRIGGERnometry",
+  "title": "The Grooming Gangs Scandal Britain Tried To Bury",
   "verdict": "bounce"
  },
  "triggernometry|e0e094f8-f56d-11f1-b2d2-23e9ade9f51d": {
