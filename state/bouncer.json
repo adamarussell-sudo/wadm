@@ -247,6 +247,14 @@
   "title": "Lay Your Head to Rest (Timothy Bell)",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634039.mp3": {
+  "at": "2026-12-18T00:29:43.508942+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep1275 | \"Les Miserables 1 - The Thief and the Bishop\"",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634073.mp3": {
   "at": "2026-12-04T19:00:13.681383+00:00",
   "by": "keywords",
@@ -1175,6 +1183,14 @@
   "title": "Margaret Cavendish",
   "verdict": "air"
  },
+ "in-our-time|urn:bbc:podcast:m00349s6": {
+  "at": "2026-12-18T00:29:43.508942+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "In Our Time",
+  "title": "The Pre-Raphaelites",
+  "verdict": "air"
+ },
  "in-our-time|urn:bbc:podcast:p0pdpszb": {
   "at": "2026-11-02T11:02:52.878475+00:00",
   "by": "keywords",
@@ -1599,6 +1615,14 @@
   "title": "Episode #042 ... Optimism",
   "verdict": "air"
  },
+ "philosophize-this|70cad7167793aa219162a88b58924d75": {
+  "at": "2026-12-18T00:29:43.508942+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #043 ... Tolerance",
+  "verdict": "air"
+ },
  "philosophize-this|73b7684662b24a981ee5d182dc36992b": {
   "at": "2026-12-02T12:16:07.547609+00:00",
   "by": "keywords",
@@ -1941,6 +1965,14 @@
   "reason": "clean",
   "show": "Planet Money",
   "title": "The rise of gift guides and the shop slop industrial complex",
+  "verdict": "air"
+ },
+ "planet-money|a3fcc983-fcc3-43a6-80cc-bc5873816305": {
+  "at": "2026-12-18T00:29:43.508942+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "Inside a BOOK auction",
   "verdict": "air"
  },
  "planet-money|a9266ebd-d7eb-4685-a991-962682f71dfc": {
@@ -2373,6 +2405,14 @@
   "reason": "clean",
   "show": "Selected Shorts",
   "title": "Bonus: Meg Wolitzer Talks to Alison Stewart",
+  "verdict": "air"
+ },
+ "selected-shorts|facd5982-7fd9-4c41-a2b0-9379e75b8661": {
+  "at": "2026-12-18T00:29:43.508942+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Generation Gap with Wajahat Ali",
   "verdict": "air"
  },
  "shop-talk-live-fine-woodworking|0044b96e-b1d1-4fca-9414-492cc4d56de2": {
