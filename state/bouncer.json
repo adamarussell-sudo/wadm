@@ -7,6 +7,14 @@
   "title": "Fountains of Wayne — “Stacy’s Mom”",
   "verdict": "air"
  },
+ "60-songs-that-explain-the-90s|0f75cd64-d6c5-11ec-9750-b38b1ca57877": {
+  "at": "2026-12-18T16:12:53.582513+00:00",
+  "by": "keywords",
+  "reason": "mentions biden",
+  "show": "60 Songs That Explain the '90s",
+  "title": "New Radicals—“You Get What You Give”",
+  "verdict": "bounce"
+ },
  "60-songs-that-explain-the-90s|107f9bb0-edf2-11f1-a087-070d12874fb4": {
   "at": "2026-12-04T19:00:13.681383+00:00",
   "by": "keywords",
@@ -37,6 +45,14 @@
   "reason": "clean",
   "show": "60 Songs That Explain the '90s",
   "title": "Elliott Smith — “Between the Bars”",
+  "verdict": "air"
+ },
+ "60-songs-that-explain-the-90s|5f4790ac-085c-11ed-af88-6f28f2db4d7a": {
+  "at": "2026-12-18T16:12:53.582513+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "60 Songs That Explain the '90s",
+  "title": "“Closer”—Nine Inch Nails",
   "verdict": "air"
  },
  "60-songs-that-explain-the-90s|703e0ae0-dd5e-11f1-8000-b3266eb28b84": {
@@ -909,6 +925,14 @@
   "reason": "clean",
   "show": "Freakonomics Radio",
   "title": "699. Is a Chatbot as Good as a Therapist?",
+  "verdict": "air"
+ },
+ "freakonomics-radio|14b14c60-f213-493f-a32b-72558ae7681f": {
+  "at": "2026-12-18T16:12:53.582513+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "“The Greatest Piece of Participatory Art Ever Created” (Update)",
   "verdict": "air"
  },
  "freakonomics-radio|17f79d45-e41c-478e-b687-b671a058dd7d": {
@@ -1887,6 +1911,22 @@
   "title": "Are wildfires making the future uninsurable?",
   "verdict": "air"
  },
+ "planet-money|2003e7ce-af9a-40f9-a17d-4666647a2c40": {
+  "at": "2026-12-18T16:12:53.582513+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "The junkyard economist",
+  "verdict": "air"
+ },
+ "planet-money|27366322-a1c5-4739-af4e-dc35acf7996e": {
+  "at": "2026-12-18T16:12:53.582513+00:00",
+  "by": "keywords",
+  "reason": "mentions trump",
+  "show": "Planet Money",
+  "title": "The leaked tapes that show how the rich avoid taxes",
+  "verdict": "bounce"
+ },
  "planet-money|2ab426e3-9157-494d-b6b7-8718ad0924b6": {
   "at": "2026-12-05T18:45:15.176493+00:00",
   "by": "keywords",
@@ -2111,6 +2151,14 @@
   "title": "Episode 672: How to make money (get out of slavery)",
   "verdict": "air"
  },
+ "reasonable-doubt|gid://art19-episode-locator/V0/QbhKOkKLQj6AUga7DyA3-p6YA2CV_SZm76D1CPop7wo": {
+  "at": "2026-12-18T16:12:53.582513+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Reasonable Doubt",
+  "title": "BARD - JACKY LIANG SUBWAY HOMICIDE: Too Young For Justice?",
+  "verdict": "air"
+ },
  "reasonable-doubt|gid://art19-episode-locator/V0/_ns9dZTL4_gcdtF2_L4MXjl4bXqn2VGn6tk0X218ZoY": {
   "at": "2026-12-01T12:20:00.962746+00:00",
   "by": "keywords",
@@ -2173,6 +2221,14 @@
   "reason": "clean",
   "show": "Selected Shorts",
   "title": "Too Hot For Radio: Austin Blaze \"Hail Mary\"",
+  "verdict": "air"
+ },
+ "selected-shorts|3024abc3-b40a-48e1-97ce-5122a224cb42": {
+  "at": "2026-12-18T16:12:53.582513+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Bonus: Meg Wolitzer Talks with George Saunders",
   "verdict": "air"
  },
  "selected-shorts|3600b4ba-a423-451c-89a6-f3942ea1be9a": {
