@@ -479,6 +479,14 @@
   "title": "CBS Radio Mystery Theater_74-06-25_(0110)_Where Fear Begins",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39956116": {
+  "at": "2026-12-19T00:25:20.491132+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_74-08-12_(0131)_The Beach Of Falesa",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39956180": {
   "at": "2026-11-10T21:45:56.779155+00:00",
   "by": "keywords",
@@ -869,6 +877,14 @@
   "reason": "clean",
   "show": "Everyday Woodworking",
   "title": "Woodworking Myths #1",
+  "verdict": "air"
+ },
+ "everyday-woodworking|1fb4b5b3-7856-45dc-a93e-b7d99168fa54": {
+  "at": "2026-12-19T00:25:20.491132+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Everyday Woodworking",
+  "title": "Episode 35 Sticky Drawers, Impact Drivers and Spar Urethane",
   "verdict": "air"
  },
  "everyday-woodworking|5f56da56-186d-4446-b0bb-ddc99991ac82": {
@@ -1413,6 +1429,14 @@
   "reason": "clean",
   "show": "Order of Man",
   "title": "Why Your Relationships Need More Leadership and Less Control | ASK ME ANYTHING",
+  "verdict": "air"
+ },
+ "order-of-man|d3e68530-4bb5-4e55-8a58-e4d6ff172ef4": {
+  "at": "2026-12-19T00:25:20.491132+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Order of Man",
+  "title": "2027 Will Not Be Your Year If... | FRIDAY FIELD NOTES",
   "verdict": "air"
  },
  "order-of-man|dfbd8c25-1f3d-4f14-a886-ce6bfcfa39c2": {
@@ -3175,6 +3199,14 @@
   "title": "Episode 321: The Mystery of COMEDY: Stand-Up Steven Randolph!",
   "verdict": "air"
  },
+ "the-best-of-coast-to-coast-am|984e401e-131f-4e30-a50b-b52401107901": {
+  "at": "2026-12-19T00:25:20.491132+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Episode 322: Tales from the HEARSE: Author David Allen Voyles!",
+  "verdict": "air"
+ },
  "the-best-of-coast-to-coast-am|a6aa8bcd-b0aa-444b-b05a-b51500ac4df9": {
   "at": "2026-12-03T20:59:59.101370+00:00",
   "by": "keywords",
@@ -3877,6 +3909,14 @@
   "reason": "clean",
   "show": "Wood Talk | Woodworking",
   "title": "We Squish the Nuts | WT620",
+  "verdict": "air"
+ },
+ "wood-talk-woodworking|6b22aecd979b58e62cff51dc": {
+  "at": "2026-12-19T00:25:20.491132+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Wood Talk | Woodworking",
+  "title": "Hands Hurt? Get Rid of These | WT621",
   "verdict": "air"
  },
  "wood-talk-woodworking|http://archive.org/download/wt089/WT_065.mp3": {
