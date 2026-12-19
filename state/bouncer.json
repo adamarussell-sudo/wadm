@@ -375,6 +375,14 @@
   "title": "Ep0405 | \"Sagamore Cottage\"",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634951.mp3": {
+  "at": "2026-12-19T23:50:55.010959+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep0439 | \"Half a Life\"",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634952.mp3": {
   "at": "2026-12-01T22:47:43.865870+00:00",
   "by": "keywords",
@@ -1167,6 +1175,14 @@
   "title": "Chestnut Roasters, Part 2",
   "verdict": "air"
  },
+ "hit-parade|48592ec8-53de-11ed-bd54-bf0ffc0b605c": {
+  "at": "2026-12-19T23:50:55.010959+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Hit Parade",
+  "title": "Point of No Return Part 1",
+  "verdict": "air"
+ },
  "hit-parade|48598d96-53de-11ed-bd54-dbba09bdb314": {
   "at": "2026-11-30T22:04:08.220347+00:00",
   "by": "keywords",
@@ -1293,6 +1309,14 @@
   "reason": "clean",
   "show": "Modern Wisdom",
   "title": "The Strange Freedom To Be Disliked - James Blunt - #1177",
+  "verdict": "air"
+ },
+ "modern-wisdom|e90e4388-2c77-11f1-9c5d-8be23df55f02": {
+  "at": "2026-12-19T23:50:55.010959+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Modern Wisdom",
+  "title": "Ancient Rome, Christianity & Charles Dickens - Tom Holland - #1191",
   "verdict": "air"
  },
  "myths-and-legends|43653d3d-4ca3-427c-ae71-af6b0025fc59": {
@@ -2263,6 +2287,14 @@
   "title": "Too Hot For Radio: Austin Blaze \"Hail Mary\"",
   "verdict": "air"
  },
+ "selected-shorts|287efa6b-2882-4ac2-816d-bc04c33e8a70": {
+  "at": "2026-12-19T23:50:55.010959+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Tell Me More: Jodi Kantor",
+  "verdict": "air"
+ },
  "selected-shorts|3024abc3-b40a-48e1-97ce-5122a224cb42": {
   "at": "2026-12-18T16:12:53.582513+00:00",
   "by": "keywords",
@@ -2965,6 +2997,14 @@
   "reason": "clean",
   "show": "The Adam and Dr. Drew Show",
   "title": "#2112 - Allah’s Futile Sword, Peptides, And How To Judge A Culture FT. Trevor Kruder | Part 2",
+  "verdict": "air"
+ },
+ "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/c5mbyXgzHk2IpPh43wSkJ3WpjsSpBxIeVdic41HJNTs": {
+  "at": "2026-12-19T23:50:55.010959+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Adam and Dr. Drew Show",
+  "title": "#2117 - Nithya Raman Sworn In as L.A. Mayor | Part 2",
   "verdict": "air"
  },
  "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/g98e3zHuTKNKYgh1jU_33-H7awhaQ9lJy_Dhg7NSeCo": {
