@@ -1551,6 +1551,14 @@
   "title": "Ep 778 - The Far Side, by Gary Larson",
   "verdict": "air"
  },
+ "overdue|gid://art19-episode-locator/V0/My1dYaffHr-kamdMNIsnj5YmIvbUe5_uh7KwA64mvg4": {
+  "at": "2026-12-20T15:40:34.971895+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Overdue",
+  "title": "Ep 780 - The Nutcracker and the Mouse King, by E.T.A. Hoffmann",
+  "verdict": "air"
+ },
  "overdue|gid://art19-episode-locator/V0/QzcTXk132lUtjHJeha3CgUlx1vbjmyT8xUGazr0WWj8": {
   "at": "2026-11-14T21:41:49.110119+00:00",
   "by": "keywords",
@@ -1829,6 +1837,14 @@
   "reason": "clean",
   "show": "Picture This: Photography Podcast",
   "title": "BEWARE: Photography SCAMS",
+  "verdict": "air"
+ },
+ "picture-this-photography-podcast|83cdc528-b29c-4057-8cf2-45207d2b3b9c": {
+  "at": "2026-12-20T15:40:34.971895+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Picture This: Photography Podcast",
+  "title": "I was WRONG about Sony!",
   "verdict": "air"
  },
  "picture-this-photography-podcast|8874ee0b-8751-4cb6-aaa5-51c6b251bad9": {
@@ -2559,6 +2575,14 @@
   "title": "STL288: Never met a vise he didn't like",
   "verdict": "air"
  },
+ "shop-talk-live-fine-woodworking|3978d01f-c89c-458b-b92b-48f42bf02148": {
+  "at": "2026-12-20T15:40:34.971895+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Shop Talk Live - Fine Woodworking",
+  "title": "STL379: Talking Shop with Matt Estlea",
+  "verdict": "air"
+ },
  "shop-talk-live-fine-woodworking|415e6467-25ba-417a-8c9f-8ad7c3787da7": {
   "at": "2026-12-13T09:05:44.193796+00:00",
   "by": "keywords",
@@ -2669,6 +2693,14 @@
   "reason": "clean",
   "show": "ShopNotes Podcast",
   "title": "ShopNotes Podcast E214: Double Router All the Way Across the Sky",
+  "verdict": "air"
+ },
+ "shopnotes-podcast|db628b00-29c5-11f0-aa5d-b3f1cd006994": {
+  "at": "2026-12-20T15:40:34.971895+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "ShopNotes Podcast",
+  "title": "ShopNotes Podcast E230: Peak Ridiculousness",
   "verdict": "air"
  },
  "shopnotes-podcast|fa048e5a-eddc-11f1-b65d-2b08836cfce9": {
@@ -2789,6 +2821,14 @@
   "reason": "clean",
   "show": "SmartLess",
   "title": "\"Beastie Boys\"",
+  "verdict": "air"
+ },
+ "smartless|aacb43b3-66a4-46fa-8fa0-4439ff24c619": {
+  "at": "2026-12-20T15:40:34.971895+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "\"RE-RELEASE: Robert Downey Jr.”",
   "verdict": "air"
  },
  "smartless|af235812-427d-4250-8c61-bc9debe217e6": {
