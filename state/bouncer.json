@@ -623,6 +623,14 @@
   "title": "CBS Radio Mystery Theater_78-10-20_(0908)_The Outside Girl",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978516": {
+  "at": "2026-12-21T00:22:42.245282+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_78-10-23_(0909)_The Lazarus Syndrome",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978530": {
   "at": "2026-12-10T00:52:09.170262+00:00",
   "by": "keywords",
@@ -1061,6 +1069,14 @@
   "reason": "clean",
   "show": "Freakonomics Radio",
   "title": "What Now? with Trevor Noah | Michael Che: The Unspoken Rules of Comedy",
+  "verdict": "air"
+ },
+ "freakonomics-radio|http://www.wnyc.org/articles/freakonomics-podcast/2012/dec/05/things-they-taught-me/": {
+  "at": "2026-12-21T00:22:42.245282+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "104. The Things They Taught Me",
   "verdict": "air"
  },
  "freakonomics-radio|http://www.wnyc.org/articles/freakonomics-podcast/2013/mar/13/parking-hell/": {
@@ -3223,6 +3239,14 @@
   "title": "Angels - Best of Coast to Coast AM - 11/12/26",
   "verdict": "air"
  },
+ "the-best-of-coast-to-coast-am|35a56035-872e-478a-99de-b52600a7d5a2": {
+  "at": "2026-12-21T00:22:42.245282+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Sound Science - Best of Coast to Coast AM - 12/19/26",
+  "verdict": "air"
+ },
  "the-best-of-coast-to-coast-am|36d56a1c-0299-4f43-bd06-b4ff00ae66e4": {
   "at": "2026-11-11T22:19:39.752401+00:00",
   "by": "keywords",
@@ -3413,6 +3437,14 @@
   "reason": "clean",
   "show": "The Book Club | PragerU",
   "title": "Mike Benz: Moby-Dick by Herman Melville | The Book Club | PragerU",
+  "verdict": "air"
+ },
+ "the-book-club-prageru|tag:soundcloud,2010:tracks/1033454392": {
+  "at": "2026-12-21T00:22:42.245282+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Book Club | PragerU",
+  "title": "The Book Club: The Death of Ivan Ilyich by Tolstoy with Matt Walsh",
   "verdict": "air"
  },
  "the-cal-newport-show|02638740-ddf7-11f1-85b4-1733203223e9": {
@@ -3878,6 +3910,14 @@
   "show": "TRIGGERnometry",
   "title": "They're Taking Us Back into the EU! - Off the Fence",
   "verdict": "bounce"
+ },
+ "triggernometry|7128546a-fa3c-11f1-8d25-ef58fbb26bff": {
+  "at": "2026-12-21T00:22:42.245282+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "TRIGGERnometry",
+  "title": "The Psychological Trick That Explains the Modern Left - Sarah Haider",
+  "verdict": "air"
  },
  "triggernometry|7e9d085e-e81a-11f1-b889-7fe9c244293b": {
   "at": "2026-11-28T10:55:32.412352+00:00",
