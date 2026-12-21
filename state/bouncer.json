@@ -303,6 +303,14 @@
   "title": "Ep1191 | \"The Man of Two Centuries\"",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634171.mp3": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep1233 | \"Lovely People\"",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634549.mp3": {
   "at": "2026-11-27T22:00:27.852832+00:00",
   "by": "keywords",
@@ -935,6 +943,14 @@
   "title": "Tools I Can't Live Without #1",
   "verdict": "air"
  },
+ "everyday-woodworking|95b95eb3-5c4e-412c-afe1-911a2e513f3c": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Everyday Woodworking",
+  "title": "Episode 37: Measuring Odd Widths, Cell Phones In the Shop, and our Oak Veneer Refinishing Project Part 2",
+  "verdict": "air"
+ },
  "everyday-woodworking|c57892e6-4d69-41c3-9a1f-3e480db9cbd2": {
   "at": "2026-12-12T11:01:34.467846+00:00",
   "by": "keywords",
@@ -1183,6 +1199,14 @@
   "title": "Music Trivia: The Aretha Franklin Edition",
   "verdict": "air"
  },
+ "hit-parade|48589ff8-53de-11ed-bd54-6f1e0377df0a": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Hit Parade",
+  "title": "Still Billy Joel to Me Part 2",
+  "verdict": "air"
+ },
  "hit-parade|4858e85a-53de-11ed-bd54-2bd86c2cddbc": {
   "at": "2026-11-05T11:08:14.064046+00:00",
   "by": "keywords",
@@ -1287,6 +1311,14 @@
   "title": "Archive: Karma",
   "verdict": "air"
  },
+ "in-our-time|urn:bbc:podcast:p0pnlrj8": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "In Our Time",
+  "title": "Archive: Christina Rossetti",
+  "verdict": "air"
+ },
  "modern-wisdom|08220162-2c76-11f1-89ce-77c6815fa6ce": {
   "at": "2026-11-01T21:40:38.438238+00:00",
   "by": "keywords",
@@ -1333,6 +1365,14 @@
   "reason": "clean",
   "show": "Modern Wisdom",
   "title": "Ancient Rome, Christianity & Charles Dickens - Tom Holland - #1191",
+  "verdict": "air"
+ },
+ "modern-wisdom|fcd7a2ce-2c77-11f1-8491-8f67553368a0": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Modern Wisdom",
+  "title": "The Life-Changing Philosophy That History Tried To Bury - Jonny Thomson - #1192",
   "verdict": "air"
  },
  "myths-and-legends|43653d3d-4ca3-427c-ae71-af6b0025fc59": {
@@ -1717,6 +1757,14 @@
   "reason": "clean",
   "show": "Philosophize This!",
   "title": "Episode #042 ... Optimism",
+  "verdict": "air"
+ },
+ "philosophize-this|6f654556215da3dca798341412931011": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #085 ... Peter Singer on Effective Altruism",
   "verdict": "air"
  },
  "philosophize-this|70cad7167793aa219162a88b58924d75": {
@@ -2111,6 +2159,14 @@
   "title": "Dollarizing Argentina",
   "verdict": "air"
  },
+ "planet-money|b7ca109a-9b2b-47ae-9a73-9b892641dd75": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "Beware: the skincare sales trap",
+  "verdict": "air"
+ },
  "planet-money|c1a4114a-d661-4e44-8e4b-6f0c0833878c": {
   "at": "2026-11-28T10:55:32.412352+00:00",
   "by": "keywords",
@@ -2293,6 +2349,14 @@
   "reason": "clean",
   "show": "Scamtown",
   "title": "Threatin | 8",
+  "verdict": "air"
+ },
+ "selected-shorts|111e3616-e4e5-4b78-9750-cce64c5885f9": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Meg Wolitzer Talks with Louise Erdrich",
   "verdict": "air"
  },
  "selected-shorts|1852c5e6-6421-4866-a46a-aed8011055fc": {
@@ -2853,6 +2917,14 @@
   "reason": "clean",
   "show": "SmartLess",
   "title": "\"Ray Winstone\"",
+  "verdict": "air"
+ },
+ "smartless|b944b318-e7a4-442d-8f23-0ccf88f442ef": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "\"Nick Frost\"",
   "verdict": "air"
  },
  "smartless|d61629b1-61d8-4919-83c8-ca5d13281bf4": {
@@ -3797,6 +3869,14 @@
   "reason": "clean",
   "show": "The Mortise & Tenon Podcast",
   "title": "73 – The Tenth Anniversary Issue",
+  "verdict": "air"
+ },
+ "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/2157294723": {
+  "at": "2026-12-21T19:47:49.105517+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Mortise & Tenon Podcast",
+  "title": "76 – Coperthwaite Chapter 1 Part 2",
   "verdict": "air"
  },
  "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/2224146275": {
