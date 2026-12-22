@@ -255,6 +255,22 @@
   "title": "Song 182: “Many Rivers to Cross” by Jimmy Cliff",
   "verdict": "air"
  },
+ "a-history-of-rock-music-in-500-songs|eac17dbb-9d9c-5507-917f-e22e60735395": {
+  "at": "2026-12-22T17:31:35.871550+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "A History of Rock Music in 500 Songs",
+  "title": "Song 185: “Peaches En Regalia” by Frank Zappa",
+  "verdict": "air"
+ },
+ "anatomy-of-murder|b4703af5-8100-4dfc-9da4-7bdd419d2504": {
+  "at": "2026-12-22T17:31:35.871550+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Anatomy of Murder",
+  "title": "Granza - Part 2 (Claudia Maupin and Oliver ‘Chip’ Northup)",
+  "verdict": "air"
+ },
  "anatomy-of-murder|b5c1f8b9-8c41-4196-b263-3ebf13f539c6": {
   "at": "2026-11-26T21:59:45.389417+00:00",
   "by": "keywords",
@@ -1037,6 +1053,14 @@
   "reason": "clean",
   "show": "Freakonomics Radio",
   "title": "697. Whose Game Are You Playing?",
+  "verdict": "air"
+ },
+ "freakonomics-radio|af0f618e-bb92-4f53-8262-2afa4b2da1c7": {
+  "at": "2026-12-22T17:31:35.871550+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "599. The World's Most Valuable Unused Resource",
   "verdict": "air"
  },
  "freakonomics-radio|c7a5d16d-c9c2-4986-bf39-5edd0bcf6054": {
@@ -2791,6 +2815,14 @@
   "title": "ShopNotes Podcast E294: In Ray We Trust",
   "verdict": "air"
  },
+ "small-town-murder|97d33662-041c-4e4a-bf0a-b78e70e32874": {
+  "at": "2026-12-22T17:31:35.871550+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Small Town Murder",
+  "title": "The Christmas Eve Killings - New Bloomfield, Missouri",
+  "verdict": "air"
+ },
  "small-town-murder|d25a929b-f95b-421a-825e-e3bce378bd0c": {
   "at": "2026-11-24T22:02:37.998755+00:00",
   "by": "keywords",
@@ -3917,6 +3949,14 @@
   "reason": "clean",
   "show": "The Mortise & Tenon Podcast",
   "title": "07 - The Creation of Issue Four",
+  "verdict": "air"
+ },
+ "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/458722263": {
+  "at": "2026-12-22T17:31:35.871550+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Mortise & Tenon Podcast",
+  "title": "09 - Perfection in Woodworking with Jim McConnell",
   "verdict": "air"
  },
  "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/978902761": {
