@@ -623,6 +623,14 @@
   "title": "CBS Radio Mystery Theater_77-06-16_(0666)_Little Lucys Lethal Libation",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978034": {
+  "at": "2026-12-23T01:19:16.782073+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_77-08-17_(0696)_In The Fog",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978353": {
   "at": "2026-11-22T21:49:27.214894+00:00",
   "by": "keywords",
@@ -765,6 +773,14 @@
   "reason": "clean",
   "show": "Cocaine & Rhinestones: The History of Country Music",
   "title": "CR010 - Buck Owens & Don Rich, Part 1: Open Up Your Heart",
+  "verdict": "air"
+ },
+ "cocaine-rhinestones-the-history-of-country-music|http://cocaineandrhinestones.com/?p=50": {
+  "at": "2026-12-23T01:19:16.782073+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Cocaine & Rhinestones: The History of Country Music",
+  "title": "CR014 - Ralph Mooney: The Sound of Country Music",
   "verdict": "air"
  },
  "cocaine-rhinestones-the-history-of-country-music|https://cocaineandrhinestones.com/?p=771": {
@@ -1869,6 +1885,14 @@
   "reason": "clean",
   "show": "Philosophize This!",
   "title": "Episode #197 ... New Atheists and cosmic purpose without God - (Zizek, Goff, Nagel)",
+  "verdict": "air"
+ },
+ "philosophize-this|b1ae284ab4b6fdff66647fc7dc96b8c1": {
+  "at": "2026-12-23T01:19:16.782073+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #007 ... Daoism",
   "verdict": "air"
  },
  "philosophize-this|c0e230e4-39fa-4cca-9872-add2e4795f57": {
@@ -3295,6 +3319,14 @@
   "title": "#26101: Journey to Heapdom",
   "verdict": "air"
  },
+ "the-best-of-car-talk|a2dad569-58fc-4493-acd9-3879221e2285": {
+  "at": "2026-12-23T01:19:16.782073+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Car Talk",
+  "title": "#26102: Fin-tastic!",
+  "verdict": "air"
+ },
  "the-best-of-car-talk|c4fc536f-cf21-4dd4-9fc6-17ca53528d70": {
   "at": "2026-11-24T10:59:28.472103+00:00",
   "by": "keywords",
@@ -3525,6 +3557,14 @@
   "reason": "clean",
   "show": "The Best of Coast to Coast AM",
   "title": "Fairy Whisperer - Best of Coast to Coast AM - 11/7/26",
+  "verdict": "air"
+ },
+ "the-best-of-coast-to-coast-am|fd3d1a6f-68df-4263-ab09-b52800b45849": {
+  "at": "2026-12-23T01:19:16.782073+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Comas - Best of Coast to Coast AM - 12/21/26",
   "verdict": "air"
  },
  "the-book-club-prageru|36623092-610b-11f0-a572-abd3794b024e": {
