@@ -375,6 +375,14 @@
   "title": "Ep0623 | \"A Study in Scarlett\"",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634799.mp3": {
+  "at": "2026-12-24T01:24:38.339582+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep0487 | \"Ghost Town\"",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634823.mp3": {
   "at": "2026-11-23T21:57:18.572031+00:00",
   "by": "keywords",
@@ -839,6 +847,14 @@
   "title": "A Very Merry White Elephant with Conan and the Chill Chums",
   "verdict": "air"
  },
+ "conan-o-brien-needs-a-friend|7394d9e3-b056-471e-b4eb-fcd523a01d81": {
+  "at": "2026-12-24T01:24:38.339582+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Conan O'Brien Needs A Friend",
+  "title": "Jeff Garlin",
+  "verdict": "air"
+ },
  "conan-o-brien-needs-a-friend|74e3060b-5a9a-4eed-a091-07183e3585ba": {
   "at": "2026-11-23T11:11:59.452300+00:00",
   "by": "keywords",
@@ -925,6 +941,22 @@
   "reason": "clean",
   "show": "Crime Junkie",
   "title": "MISSING: Lisa Jameson",
+  "verdict": "air"
+ },
+ "crime-junkie|95ba6a2e-9cac-4501-9b86-f5ed63c8ee78": {
+  "at": "2026-12-24T01:24:38.339582+00:00",
+  "by": "keywords",
+  "reason": "mentions woke",
+  "show": "Crime Junkie",
+  "title": "MISSING: Tristen “Buddy” Myers",
+  "verdict": "bounce"
+ },
+ "crime-junkie|be879277-1cd6-417e-bbe0-194dd5a151dc": {
+  "at": "2026-12-24T01:24:38.339582+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Crime Junkie",
+  "title": "MURDERED: Albert & Joan Musalo",
   "verdict": "air"
  },
  "everyday-woodworking|05c6d26b-c540-4f61-9589-8d68d93fb0a6": {
@@ -1767,6 +1799,14 @@
   "title": "Episode #116 ... Structuralism and Mythology pt. 1",
   "verdict": "air"
  },
+ "philosophize-this|45a45f34ee24cbdfcfe08981326b0e1a": {
+  "at": "2026-12-24T01:24:38.339582+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #090 ... Nietzsche pt. 1 - God is dead and so is Captain Morgan",
+  "verdict": "air"
+ },
  "philosophize-this|56ad5a30-d33a-11ee-bd24-cb605acf7284": {
   "at": "2026-11-12T11:08:01.134415+00:00",
   "by": "keywords",
@@ -2605,6 +2645,14 @@
   "reason": "clean",
   "show": "Selected Shorts",
   "title": "Fitting In",
+  "verdict": "air"
+ },
+ "selected-shorts|b84d3603-12e4-4223-86a7-5f287fda5012": {
+  "at": "2026-12-24T01:24:38.339582+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Too Hot For Radio: Carmen Maria Machado \"Persephone Rides at the End of Days\"",
   "verdict": "air"
  },
  "selected-shorts|b948ae48-2e70-4fcb-89a3-dce464fc4f9c": {
