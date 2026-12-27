@@ -727,6 +727,14 @@
   "title": "CBS Radio Mystery Theater_78-12-25_(0935)_If I Cant Have You",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978550": {
+  "at": "2026-12-27T00:40:04.456440+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_79-01-04_(0939)_The Look",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39978633": {
   "at": "2026-11-18T21:56:34.464453+00:00",
   "by": "keywords",
@@ -1343,6 +1351,14 @@
   "title": "Chestnut Roasters Edition (Encore)",
   "verdict": "air"
  },
+ "hit-parade|48580494-53de-11ed-bd54-b3a1acf4b145": {
+  "at": "2026-12-27T00:40:04.456440+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Hit Parade",
+  "title": "One Year: Hey Macarena!",
+  "verdict": "air"
+ },
  "hit-parade|48587c12-53de-11ed-bd54-573d42378e24": {
   "at": "2026-11-21T10:52:21.113323+00:00",
   "by": "keywords",
@@ -1397,6 +1413,14 @@
   "reason": "clean",
   "show": "I Dream of Cameras",
   "title": "Episode 86 • Marie, You Win",
+  "verdict": "air"
+ },
+ "i-dream-of-cameras|5fc70edcd32fb7060d0fb7a0:5fc7e3002b4aac18447aa59a:6b232af320992b3aaf6a80cf": {
+  "at": "2026-12-27T00:40:04.456440+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "I Dream of Cameras",
+  "title": "Episode 107 • Unforgivably Prodigious",
   "verdict": "air"
  },
  "in-our-time|urn:bbc:podcast:m00325cd": {
@@ -2999,6 +3023,14 @@
   "title": "ShopNotes Podcast E292: Church Shoe->Shop Shoe->Mowing Shoe",
   "verdict": "air"
  },
+ "shopnotes-podcast|29d2f530-6fda-11ec-9a47-7b6bba1a236c": {
+  "at": "2026-12-27T00:40:04.456440+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "ShopNotes Podcast",
+  "title": "ShopNotes Podcast E098: Frankenstein Projects",
+  "verdict": "air"
+ },
  "shopnotes-podcast|303c760c-152a-11ee-9021-af0d79e61464": {
   "at": "2026-11-27T10:59:06.568255+00:00",
   "by": "keywords",
@@ -3797,6 +3829,14 @@
   "reason": "clean",
   "show": "The Best of Coast to Coast AM",
   "title": "Episode 317: Have you had this recurring dream?",
+  "verdict": "air"
+ },
+ "the-best-of-coast-to-coast-am|f04c84bf-c6e5-41e5-9365-b52c00ad477e": {
+  "at": "2026-12-27T00:40:04.456440+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Angels - Best of Coast to Coast AM - 12/25/26",
   "verdict": "air"
  },
  "the-best-of-coast-to-coast-am|f0abc84d-6530-4c6d-85be-b50500b26028": {
