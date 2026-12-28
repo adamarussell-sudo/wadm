@@ -375,6 +375,14 @@
   "title": "Ep1233 | \"Lovely People\"",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634243.mp3": {
+  "at": "2026-12-28T00:59:21.904664+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep1131 | \"Bloodline\"",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634549.mp3": {
   "at": "2026-11-27T22:00:27.852832+00:00",
   "by": "keywords",
@@ -2151,6 +2159,14 @@
   "title": "Mirrorless Camera MYTHS",
   "verdict": "air"
  },
+ "picture-this-photography-podcast|496699fb-b22f-4742-8ba3-51d5ed06086c": {
+  "at": "2026-12-28T00:59:21.904664+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Picture This: Photography Podcast",
+  "title": "Ways to Ruin a Portrait Photoshoot",
+  "verdict": "air"
+ },
  "picture-this-photography-podcast|58a147dc-df24-40fa-98bc-40e95870d9f8": {
   "at": "2026-11-24T10:59:28.472103+00:00",
   "by": "keywords",
@@ -3239,6 +3255,14 @@
   "title": "\"RE-RELEASE: Tom Hanks\"",
   "verdict": "air"
  },
+ "smartless|78a24e67-82ee-418d-b97e-13f28bc39d87": {
+  "at": "2026-12-28T00:59:21.904664+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "\"Holiday Bonus\"",
+  "verdict": "air"
+ },
  "smartless|8e26ceb2-50a2-46c5-8680-8923ef301453": {
   "at": "2026-11-01T15:33:27.683229+00:00",
   "by": "keywords",
@@ -3413,6 +3437,14 @@
   "reason": "clean",
   "show": "Strong Songs",
   "title": "\"Born to Run\" by Bruce Springsteen",
+  "verdict": "air"
+ },
+ "strong-songs|4cf21d7e-dec9-4d7a-ab24-09e34abbb498": {
+  "at": "2026-12-28T00:59:21.904664+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Strong Songs",
+  "title": "Clever Key Changes & Viral Math Rock",
   "verdict": "air"
  },
  "strong-songs|73951c4c-a7fa-4d9b-8943-fea18c494023": {
