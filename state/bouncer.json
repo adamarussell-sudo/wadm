@@ -767,6 +767,14 @@
   "title": "CBS Radio Mystery Theater_79-06-18_(0989)_The Unquiet Tomb",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39987304": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_75-10-13_(0361)_The Last Lesson",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/40425494": {
   "at": "2026-12-14T01:52:14.785322+00:00",
   "by": "keywords",
@@ -885,6 +893,14 @@
   "reason": "clean",
   "show": "Cocaine & Rhinestones: The History of Country Music",
   "title": "BONUS: Cocaine & Rhinestones Season 1 Q&A",
+  "verdict": "air"
+ },
+ "conan-o-brien-needs-a-friend|0e78a2e5-3ba2-486d-8b80-3cfc471aea4e": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Conan O'Brien Needs A Friend",
+  "title": "Willem Dafoe",
   "verdict": "air"
  },
  "conan-o-brien-needs-a-friend|170c122d-55f4-4892-8b16-1005c2468dd5": {
@@ -1181,6 +1197,14 @@
   "reason": "clean",
   "show": "Freakonomics Radio",
   "title": "How Handel Got His Mojo Back (Update)",
+  "verdict": "air"
+ },
+ "freakonomics-radio|511183af-1167-4638-9a09-67c153cd4ba1": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "Meet Warren Zanes, the Author and Rocker Behind the Springsteen Movie | Better in Person",
   "verdict": "air"
  },
  "freakonomics-radio|5de8df8f-7598-421e-8483-7154f76c07cc": {
@@ -1879,6 +1903,14 @@
   "title": "The Sillymarillion Ep 05 - The Last Stage (of the First Age) (J.R.R. Tolkien's The Silmarillion)",
   "verdict": "air"
  },
+ "overdue|gid://art19-episode-locator/V0/i44RN_tCQPEzpWcSolsbShXV703vOZB6fxi656iuV-8": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Overdue",
+  "title": "Ep 782 - Good Spirits (Ghosted #1), by B.K. Borison",
+  "verdict": "air"
+ },
  "overdue|gid://art19-episode-locator/V0/kl3DtFobw_lNTFreuxvSVNK04gB9ROai-ruBLKOEwfk": {
   "at": "2026-11-02T21:45:19.455287+00:00",
   "by": "keywords",
@@ -2503,6 +2535,14 @@
   "title": "Indicators of the Year, Past and Future",
   "verdict": "air"
  },
+ "planet-money|e3c07369-a98a-4c90-a9fe-5cbfb4be51de": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "The most economic holiday movie (Classic)",
+  "verdict": "air"
+ },
  "planet-money|e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722": {
   "at": "2026-12-03T20:59:59.101370+00:00",
   "by": "keywords",
@@ -2677,6 +2717,14 @@
   "reason": "clean",
   "show": "Scamtown",
   "title": "Threatin | 8",
+  "verdict": "air"
+ },
+ "scamtown|gid://art19-episode-locator/V0/v3mvzQcD1krkU2kZYbsn92JQoOT02y-QNu2agyrAdCo": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Scamtown",
+  "title": "The Dog Lady & The Inmate | 3",
   "verdict": "air"
  },
  "selected-shorts|111e3616-e4e5-4b78-9750-cce64c5885f9": {
@@ -3527,6 +3575,14 @@
   "title": "#2115 - Adam Doubles Down on a Controversial Take | Part 2",
   "verdict": "air"
  },
+ "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/Ov8k0G-VLgjJ6_3U0VmfE3xjB7Nc6Lo8aNfkA7pRO3g": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Adam and Dr. Drew Show",
+  "title": "Classic #536: Oh We Tailgate",
+  "verdict": "air"
+ },
  "the-adam-and-dr-drew-show|gid://art19-episode-locator/V0/P5ok9innOVB6a8Iym2ogYVUekWduxDLD6JKUKVh4_1E": {
   "at": "2026-11-20T21:53:53.365150+00:00",
   "by": "keywords",
@@ -3701,6 +3757,14 @@
   "reason": "clean",
   "show": "The Best of Car Talk",
   "title": "#2697: Pull My Finger",
+  "verdict": "air"
+ },
+ "the-best-of-car-talk|c919f294-121e-4bf8-87a9-d788aa34721b": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Car Talk",
+  "title": "#26103: The King's Cab",
   "verdict": "air"
  },
  "the-best-of-car-talk|de8caa0d-8012-4ced-98f8-29d7637e0e23": {
@@ -3887,6 +3951,14 @@
   "title": "John Lennon - Best of Coast to Coast AM - 12/10/26",
   "verdict": "air"
  },
+ "the-best-of-coast-to-coast-am|d58c2e07-b70c-47c6-b959-b52e00a9e93c": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "The Year In UFO's - Best of Coast to Coast AM - 12/27/26",
+  "verdict": "air"
+ },
  "the-best-of-coast-to-coast-am|eaca8f04-ad07-489c-8f3b-b51700ad68e3": {
   "at": "2026-12-06T02:17:46.853104+00:00",
   "by": "keywords",
@@ -4045,6 +4117,14 @@
   "reason": "clean",
   "show": "The Cal Newport Show",
   "title": "Can We Escape Our Internet Hell?",
+  "verdict": "air"
+ },
+ "the-cal-newport-show|f3f82ad4-feef-11f1-b7e8-57712a854c39": {
+  "at": "2026-12-28T20:47:16.841388+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Cal Newport Show",
+  "title": "A Serious Argument Against AI Doom",
   "verdict": "air"
  },
  "the-cal-newport-show|fec5d0de-e693-11f1-98ac-9fc526b6aa58": {

@@ -135,7 +135,7 @@
  },
  "overdue": {
   "art": null,
-  "checked": "2026-12-20T15:40:34.971895+00:00",
+  "checked": "2026-12-28T20:47:16.841388+00:00",
   "feed": "https://rss.art19.com/overdue",
   "name": "Overdue"
  },
@@ -191,7 +191,7 @@
   "apple_id": 1759446975,
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/5b/4d/83/5b4d834b-7d67-73b6-f54c-ad8722dc5d0a/mza_12778752719038456598.jpeg/600x600bb.jpg",
   "artist": "Apple TV / FunMeter",
-  "checked": "2026-11-04T21:52:38.526490+00:00",
+  "checked": "2026-12-28T20:47:16.841388+00:00",
   "feed": "https://rss.art19.com/scamtown",
   "name": "Scamtown"
  },
@@ -261,7 +261,7 @@
  },
  "the-best-of-car-talk": {
   "art": null,
-  "checked": "2026-12-23T17:13:14.282101+00:00",
+  "checked": "2026-12-28T20:47:16.841388+00:00",
   "feed": "https://feeds.npr.org/510208/podcast.xml",
   "name": "The Best of Car Talk"
  },
