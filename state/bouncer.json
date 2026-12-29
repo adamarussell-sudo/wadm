@@ -1127,6 +1127,14 @@
   "title": "Private Buys - The Best Places To Buy Bargain Tools",
   "verdict": "air"
  },
+ "everyday-woodworking|7a47e029-79ee-4139-9be4-88864f6c8e61": {
+  "at": "2026-12-29T17:56:06.899850+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Everyday Woodworking",
+  "title": "Buy Cheap and Treat ‘Em Well",
+  "verdict": "air"
+ },
  "everyday-woodworking|94a2d613-db2d-4e8d-9734-b0cc614fd4f9": {
   "at": "2026-11-25T11:02:35.242492+00:00",
   "by": "keywords",
@@ -1301,6 +1309,14 @@
   "reason": "clean",
   "show": "Freakonomics Radio",
   "title": "What Now? with Trevor Noah | Michael Che: The Unspoken Rules of Comedy",
+  "verdict": "air"
+ },
+ "freakonomics-radio|http://www.wnyc.org/articles/freakonomics-podcast/2010/nov/03/how-much-does-the-president-of-the-us-really-matter/": {
+  "at": "2026-12-29T17:56:06.899850+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "11. How Much Does the President of the U.S. Really Matter?",
   "verdict": "air"
  },
  "freakonomics-radio|http://www.wnyc.org/articles/freakonomics-podcast/2012/dec/05/things-they-taught-me/": {
@@ -3519,6 +3535,14 @@
   "title": "Fiddle Battles and Bad Sax",
   "verdict": "air"
  },
+ "strong-songs|b0f01f42a2b04221be395947d254261b": {
+  "at": "2026-12-29T17:56:06.899850+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Strong Songs",
+  "title": "\"Moanin'\" by Art Blakey and the Jazz Messengers",
+  "verdict": "air"
+ },
  "strong-songs|b20be9fd-00d8-48ad-ab48-ff7edb2d97bb": {
   "at": "2026-11-14T10:47:40.036545+00:00",
   "by": "keywords",
@@ -4511,6 +4535,14 @@
   "title": "\"The Winning Message in Politics Is Envy\" – Adam Carolla",
   "verdict": "air"
  },
+ "triggernometry|2e198db0-fae6-11f1-aa9d-87d330cf7cb7": {
+  "at": "2026-12-29T17:56:06.899850+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "TRIGGERnometry",
+  "title": "\"I Wanted to Be an Imam, Then I Read the Quran\" – Ex-Muslim Danny Burmawi",
+  "verdict": "air"
+ },
  "triggernometry|56b932ea-f580-11f1-8641-57e80f6bed1f": {
   "at": "2026-12-16T04:44:15.372265+00:00",
   "by": "keywords",
@@ -4734,6 +4766,14 @@
   "show": "WSJ Your Money Briefing",
   "title": "Buying a Home in 2025: How Tariffs and Labor Shortages Could Impact the Market",
   "verdict": "bounce"
+ },
+ "wsj-your-money-briefing|35e4f0ca-d9e2-11e9-bb1c-0f863918f0ab": {
+  "at": "2026-12-29T17:56:06.899850+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "WSJ Your Money Briefing",
+  "title": "Comcast Announces New 'Peacock' Streaming Service",
+  "verdict": "air"
  },
  "wsj-your-money-briefing|45a01454-1447-11f0-954d-a37cd0d31a00": {
   "at": "2026-12-10T00:52:09.170262+00:00",
