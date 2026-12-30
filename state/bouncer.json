@@ -599,6 +599,14 @@
   "title": "CBS Radio Mystery Theater_74-04-18_(0077)_A Portrait Of Death",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39952328": {
+  "at": "2026-12-30T21:59:08.728816+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_74-05-02_(0085)_Dracula",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39956085": {
   "at": "2026-11-14T21:41:49.110119+00:00",
   "by": "keywords",
@@ -917,6 +925,14 @@
   "reason": "clean",
   "show": "Cocaine & Rhinestones: The History of Country Music",
   "title": "BONUS: Cocaine & Rhinestones Season 1 Q&A",
+  "verdict": "air"
+ },
+ "conan-o-brien-needs-a-friend|05258526-105d-46c3-a52c-bd7a55ede51b": {
+  "at": "2026-12-30T21:59:08.728816+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Conan O'Brien Needs A Friend",
+  "title": "Jeff Ross",
   "verdict": "air"
  },
  "conan-o-brien-needs-a-friend|0e78a2e5-3ba2-486d-8b80-3cfc471aea4e": {
@@ -1277,6 +1293,14 @@
   "reason": "clean",
   "show": "Freakonomics Radio",
   "title": "697. Whose Game Are You Playing?",
+  "verdict": "air"
+ },
+ "freakonomics-radio|a0675da4-248d-45e2-bf2d-34247c15c0d8": {
+  "at": "2026-12-30T21:59:08.728816+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Freakonomics Radio",
+  "title": "“We’ve Got to Figure Out How to Live Together”",
   "verdict": "air"
  },
  "freakonomics-radio|af0f618e-bb92-4f53-8262-2afa4b2da1c7": {
@@ -2087,6 +2111,14 @@
   "title": "Episode #042 ... Optimism",
   "verdict": "air"
  },
+ "philosophize-this|6e57914a38dd4381beb096e67afca616": {
+  "at": "2026-12-30T21:59:08.728816+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Philosophize This!",
+  "title": "Episode #105 ... Sartre and Camus pt. 6 - The Self",
+  "verdict": "air"
+ },
  "philosophize-this|6f654556215da3dca798341412931011": {
   "at": "2026-12-21T19:47:49.105517+00:00",
   "by": "keywords",
@@ -2263,6 +2295,14 @@
   "title": "BEWARE: Photography SCAMS",
   "verdict": "air"
  },
+ "picture-this-photography-podcast|7bab1b17-ac6f-4479-93e8-cc5f5f8ed18a": {
+  "at": "2026-12-30T21:59:08.728816+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Picture This: Photography Podcast",
+  "title": "When is Editing CHEATING?",
+  "verdict": "air"
+ },
  "picture-this-photography-podcast|83cdc528-b29c-4057-8cf2-45207d2b3b9c": {
   "at": "2026-12-20T15:40:34.971895+00:00",
   "by": "keywords",
@@ -2405,6 +2445,14 @@
   "reason": "clean",
   "show": "Planet Money",
   "title": "The Santa Suit (update)",
+  "verdict": "air"
+ },
+ "planet-money|0ea9cc4c-b99a-479d-9f54-31b161890625": {
+  "at": "2026-12-30T21:59:08.728816+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "The Rest of the Story, 2026",
   "verdict": "air"
  },
  "planet-money|1d0454cc-1590-4928-8613-39678c23a5d5": {
@@ -3375,6 +3423,14 @@
   "title": "\"RE-RELEASE: Reese Witherspoon\"",
   "verdict": "air"
  },
+ "smartless|96d2fbfe-7f98-4c0b-98d0-ebfb825189da": {
+  "at": "2026-12-30T21:59:08.728816+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "SmartLess",
+  "title": "\"Martin McDonagh\"",
+  "verdict": "air"
+ },
  "smartless|99f01603-723d-4857-8fa6-c5ffca5ccee1": {
   "at": "2026-12-03T20:59:59.101370+00:00",
   "by": "keywords",
@@ -3909,6 +3965,14 @@
   "reason": "clean",
   "show": "The Best of Coast to Coast AM",
   "title": "Divine Intervention - Best of Coast to Coast AM - 11/2/26",
+  "verdict": "air"
+ },
+ "the-best-of-coast-to-coast-am|6ad306d5-091a-4b2a-a381-b53000ad4019": {
+  "at": "2026-12-30T21:59:08.728816+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Coast to Coast AM",
+  "title": "Dying - Best of Coast to Coast AM - 12/29/26",
   "verdict": "air"
  },
  "the-best-of-coast-to-coast-am|71259625-e231-4dd9-ae83-b51200fd2b55": {
@@ -4525,6 +4589,14 @@
   "reason": "clean",
   "show": "The Mortise & Tenon Podcast",
   "title": "09 - Perfection in Woodworking with Jim McConnell",
+  "verdict": "air"
+ },
+ "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/706416823": {
+  "at": "2026-12-30T21:59:08.728816+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Mortise & Tenon Podcast",
+  "title": "15 – Workshop, Timber Frame, and Issue Seven",
   "verdict": "air"
  },
  "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/978902761": {
