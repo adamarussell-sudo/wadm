@@ -303,12 +303,28 @@
   "title": "Song 182: “Many Rivers to Cross” by Jimmy Cliff",
   "verdict": "air"
  },
+ "a-history-of-rock-music-in-500-songs|7664e620-b34b-5b6c-a942-164cb83f45e9": {
+  "at": "2026-12-30T01:51:12.783476+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "A History of Rock Music in 500 Songs",
+  "title": "Song 183: “Pinball Wizard” by the Who, Part 2: “His Disciples Lead Him In”",
+  "verdict": "air"
+ },
  "a-history-of-rock-music-in-500-songs|eac17dbb-9d9c-5507-917f-e22e60735395": {
   "at": "2026-12-22T17:31:35.871550+00:00",
   "by": "keywords",
   "reason": "clean",
   "show": "A History of Rock Music in 500 Songs",
   "title": "Song 185: “Peaches En Regalia” by Frank Zappa",
+  "verdict": "air"
+ },
+ "anatomy-of-murder|51c76aff-349a-4e9a-b366-a7208ae59ab0": {
+  "at": "2026-12-30T01:51:12.783476+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Anatomy of Murder",
+  "title": "Calling Home (Dana Bartlett)",
   "verdict": "air"
  },
  "anatomy-of-murder|b4703af5-8100-4dfc-9da4-7bdd419d2504": {
@@ -453,6 +469,14 @@
   "reason": "clean",
   "show": "CBS Radio Mystery Theater | Old Time Radio",
   "title": "Ep0511 | \"The Night Shift\"",
+  "verdict": "air"
+ },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634883.mp3": {
+  "at": "2026-12-30T01:51:12.783476+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep0371 | \"Triptych for a Witch\"",
   "verdict": "air"
  },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634894.mp3": {
@@ -2213,6 +2237,14 @@
   "reason": "clean",
   "show": "Picture This: Photography Podcast",
   "title": "Ways to Ruin a Portrait Photoshoot",
+  "verdict": "air"
+ },
+ "picture-this-photography-podcast|50adc1cb-16bd-4803-bdd1-7efe93346667": {
+  "at": "2026-12-30T01:51:12.783476+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Picture This: Photography Podcast",
+  "title": "Dear Sony, We NEED this!",
   "verdict": "air"
  },
  "picture-this-photography-podcast|58a147dc-df24-40fa-98bc-40e95870d9f8": {
