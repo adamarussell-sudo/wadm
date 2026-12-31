@@ -1599,6 +1599,14 @@
   "title": "The Pre-Raphaelites",
   "verdict": "air"
  },
+ "in-our-time|urn:bbc:podcast:m0034z6m": {
+  "at": "2026-12-31T17:51:54.830711+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "In Our Time",
+  "title": "Dracula",
+  "verdict": "air"
+ },
  "in-our-time|urn:bbc:podcast:p0pdpszb": {
   "at": "2026-11-02T11:02:52.878475+00:00",
   "by": "keywords",
@@ -2463,6 +2471,14 @@
   "title": "Are wildfires making the future uninsurable?",
   "verdict": "air"
  },
+ "planet-money|1fc9b921-fb6f-4af6-88fa-a8bc420fd5fc": {
+  "at": "2026-12-31T17:51:54.830711+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "You Can Seize Everything (The U.S. is reviving pirate law)",
+  "verdict": "air"
+ },
  "planet-money|2003e7ce-af9a-40f9-a17d-4666647a2c40": {
   "at": "2026-12-18T16:12:53.582513+00:00",
   "by": "keywords",
@@ -3213,6 +3229,14 @@
   "reason": "clean",
   "show": "Shop Talk Live - Fine Woodworking",
   "title": "STL 111: Get to know Garrett Hack better",
+  "verdict": "air"
+ },
+ "shop-talk-live-fine-woodworking|df050a98-9a81-4247-b8b5-45185e0097c2": {
+  "at": "2026-12-31T17:51:54.830711+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Shop Talk Live - Fine Woodworking",
+  "title": "STL345: Rogowski's Rose-Colored Safety Glasses",
   "verdict": "air"
  },
  "shopnotes-podcast|0e5d9c90-dee5-11f1-a5df-1bde65497de9": {
@@ -4575,6 +4599,14 @@
   "title": "86 – Building a Viking Ship with Jay Smith",
   "verdict": "air"
  },
+ "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/363703814": {
+  "at": "2026-12-31T17:51:54.830711+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Mortise & Tenon Podcast",
+  "title": "03 - Beginning Your Hand-tool Journey",
+  "verdict": "air"
+ },
  "the-mortise-tenon-podcast|tag:soundcloud,2010:tracks/404362041": {
   "at": "2026-12-19T15:27:41.016323+00:00",
   "by": "keywords",
@@ -4845,6 +4877,14 @@
   "reason": "clean",
   "show": "Wood Talk | Woodworking",
   "title": "What to Spend on Chisels | 65",
+  "verdict": "air"
+ },
+ "wood-talk-woodworking|http://archive.org/download/wt101-wt200/WT_113.mp3": {
+  "at": "2026-12-31T17:51:54.830711+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Wood Talk | Woodworking",
+  "title": "WT113 – Chuck Norris Ruins The Poll",
   "verdict": "air"
  },
  "wood-talk-woodworking|http://archive.org/download/wt101-wt200/WT_195.mp3": {
