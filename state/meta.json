@@ -3,9 +3,16 @@
   {
    "name": "A History of Rock Music in 500 Songs",
    "tier": "wildcard"
+  },
+  {
+   "name": "Lore",
+   "tags": [
+    "night"
+   ],
+   "tier": "wildcard"
   }
  ],
- "discovery_month": "2026-12",
- "episode_no": 600,
+ "discovery_month": "2027-01",
+ "episode_no": 605,
  "since_wildcard": 2
 }
