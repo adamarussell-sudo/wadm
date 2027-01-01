@@ -183,6 +183,14 @@
   "title": "“Chop Suey”—System of a Down",
   "verdict": "air"
  },
+ "60-songs-that-explain-the-90s|e1a4e6d2-8bf9-11ed-bf00-332b1de97d98": {
+  "at": "2027-01-01T01:53:56.801067+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "60 Songs That Explain the '90s",
+  "title": "“Basket Case”—Green Day",
+  "verdict": "air"
+ },
  "60-songs-that-explain-the-90s|e7b5ccea-d6d6-11ec-a4e9-675ad5a0f1a5": {
   "at": "2026-12-01T22:47:43.865870+00:00",
   "by": "keywords",
@@ -509,6 +517,14 @@
   "reason": "clean",
   "show": "CBS Radio Mystery Theater | Old Time Radio",
   "title": "Ep0440 | \"The Death Trail\"",
+  "verdict": "air"
+ },
+ "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634988.mp3": {
+  "at": "2027-01-01T01:53:56.801067+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater | Old Time Radio",
+  "title": "Ep0276 | \"The Diamond Necklace\"",
   "verdict": "air"
  },
  "cbs-radio-mystery-theater-old-time-radio|https://justcast.herokuapp.com/shows/cbs/audioposts/634993.mp3": {
@@ -1999,6 +2015,14 @@
   "title": "Ep 776 - Get Shorty, by Elmore Leonard",
   "verdict": "air"
  },
+ "overdue|http://api.spreaker.com/episode/10698929": {
+  "at": "2027-01-01T01:53:56.801067+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Overdue",
+  "title": "Ep 224 - The Curious Incident of the Dog in the Night-Time, by Mark Haddon (Bonus Episode)",
+  "verdict": "air"
+ },
  "philosophize-this|03349722-d226-11f1-b097-87c1a9716dc2": {
   "at": "2026-11-01T15:33:27.683229+00:00",
   "by": "keywords",
@@ -2909,6 +2933,14 @@
   "reason": "clean",
   "show": "Selected Shorts",
   "title": "Charming Devils",
+  "verdict": "air"
+ },
+ "selected-shorts|3f1db03f-ffb8-48ec-8d37-096503fab978": {
+  "at": "2027-01-01T01:53:56.801067+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Selected Shorts",
+  "title": "Fixated",
   "verdict": "air"
  },
  "selected-shorts|40bdde4a-d3e6-4f10-8c16-ae7500fabc59": {
@@ -4373,6 +4405,14 @@
   "reason": "clean",
   "show": "The Diary Of A CEO with Steven Bartlett",
   "title": "Most Replayed Moment: How To Get Ahead Before The New Year Even Starts! James Clear",
+  "verdict": "air"
+ },
+ "the-diary-of-a-ceo-with-steven-bartlett|flightcast:01MAZD647EQXBC073V3EVQWE3A": {
+  "at": "2027-01-01T01:53:56.801067+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Diary Of A CEO with Steven Bartlett",
+  "title": "Aliens and UFOs: Neil deGrasse Tyson and Michio Kaku on the Evidence",
   "verdict": "air"
  },
  "the-journal|72853ebc-d89b-11f1-b8d4-ef1a71586f64": {
