@@ -111,6 +111,14 @@
   "feed": "https://podcasts.files.bbci.co.uk/b006qykl.rss",
   "name": "In Our Time"
  },
+ "lore": {
+  "apple_id": 978052928,
+  "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/9b/e0/c0/9be0c09c-b803-4774-77d3-85167bc87a31/mza_16743750170316675841.jpg/600x600bb.jpg",
+  "artist": "Aaron Mahnke",
+  "checked": "2027-01-02T01:57:20.423430+00:00",
+  "feed": "https://rss.libsyn.com/shows/65267/destinations/259905.xml",
+  "name": "Lore"
+ },
  "modern-wisdom": {
   "apple_id": 1347973549,
   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/73/99/7f739968-f65e-f679-d1fd-c727118c69f0/mza_17156407142775783271.jpg/600x600bb.jpg",
@@ -261,7 +269,7 @@
  },
  "the-best-of-car-talk": {
   "art": null,
-  "checked": "2026-12-28T20:47:16.841388+00:00",
+  "checked": "2027-01-02T01:57:20.423430+00:00",
   "feed": "https://feeds.npr.org/510208/podcast.xml",
   "name": "The Best of Car Talk"
  },

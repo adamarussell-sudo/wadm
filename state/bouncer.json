@@ -679,6 +679,14 @@
   "title": "CBS Radio Mystery Theater_75-03-06_(0234)_When The Death Bell Tolls",
   "verdict": "air"
  },
+ "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977092": {
+  "at": "2027-01-02T01:57:20.423430+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "CBS Radio Mystery Theater",
+  "title": "CBS Radio Mystery Theater_75-03-07_(0235)_The Eye Of Death",
+  "verdict": "air"
+ },
  "cbs-radio-mystery-theater|https://api.spreaker.com/episode/39977103": {
   "at": "2026-11-02T21:45:19.455287+00:00",
   "by": "keywords",
@@ -1645,6 +1653,14 @@
   "reason": "clean",
   "show": "In Our Time",
   "title": "Archive: Christina Rossetti",
+  "verdict": "air"
+ },
+ "lore|7f121b6d-3ae7-41ac-81e3-e7aeca347206": {
+  "at": "2027-01-02T01:57:20.423430+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Lore",
+  "title": "Lore 322: Revisiting \"A Stranger Among Us\"",
   "verdict": "air"
  },
  "modern-wisdom|08220162-2c76-11f1-89ce-77c6815fa6ce": {
@@ -2661,6 +2677,14 @@
   "reason": "clean",
   "show": "Planet Money",
   "title": "The economics of podcasting and NPR+",
+  "verdict": "air"
+ },
+ "planet-money|c4af1752-b360-4e46-9418-29edfbd9aa4f": {
+  "at": "2027-01-02T01:57:20.423430+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "Planet Money",
+  "title": "AI is killing the web. What’s coming next?",
   "verdict": "air"
  },
  "planet-money|c970b3bf-e1a9-4882-b9aa-ee689421c7ae": {
@@ -3941,6 +3965,14 @@
   "reason": "clean",
   "show": "The Best of Car Talk",
   "title": "#26102: Fin-tastic!",
+  "verdict": "air"
+ },
+ "the-best-of-car-talk|a98978a7-6896-4f63-bd25-00f749a6a409": {
+  "at": "2027-01-02T01:57:20.423430+00:00",
+  "by": "keywords",
+  "reason": "clean",
+  "show": "The Best of Car Talk",
+  "title": "#26104: The Case of the Hissing Brakes",
   "verdict": "air"
  },
  "the-best-of-car-talk|c4fc536f-cf21-4dd4-9fc6-17ca53528d70": {
